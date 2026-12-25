@@ -1,122 +1,83 @@
-<div align="center">
+<img src="img/worked.webp" width="100%" alt="The rabbit at the foot of a mountain, with a path that winds up to the flag at its top." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=4000&pause=1000&color=8ACE00&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=The+Developer+Journey;7%2B+Years+of+Shipping" alt="Typing SVG" />
+# My journey
 
-*Everything from legacy system demolition to architecting the next era of multi-tenant SaaS.*
+From an internship on flight software to the founding team of a booking platform. The latest comes first, and each step says what there was to solve.
 
-<br/>
+<br />
 
-</div>
+## Osmopolis, founding team
 
----
+*Full-stack engineer, since May 2025*
 
-<!-- ============================================== -->
-<!-- GUIDAP V2 SECTION                             -->
-<!-- ============================================== -->
+Guidap and 4escape merged, and needed one platform for two sets of customers. I worked on the product and technical specs before the first commit, then built the API, the mobile app and the tools around them.
 
-<div align="center">
+- **Docs that go stale.** On the product I came from, the truth about an endpoint lived in three places. Here the validation, the types and the documentation all come from one Zod schema.
+- **A mobile app that is slow to review.** Looking at one button should not mean opening an app three screens deep. The React Native app is made of small components, and each one can be looked at alone in Storybook.
+- **Days lost on setup.** One command clones the projects, installs the certificates, syncs the environment and starts everything.
 
-### <img src="https://img.shields.io/badge/2025_-_Present-FF6C2C?style=for-the-badge&logo=rocket&logoColor=8ACE00" align="top" /> Guidap V2
-**Full-Stack Engineer (Founding Team)**
+[Read the case study](https://denis.guiraudet.fr/work/osmopolis-platform)
 
-</div>
+<br />
 
----
+## Guidap, frontend tech lead
 
-> Drafted the **product vision and technical specs** from day one, building out the core architecture before a single commit.<br/>
-> Obsessed over clean system boundaries and delivering a frictionless developer experience, driven by strict OpenAPI contracts and Storybook.
+*Full-stack engineer, July 2021 to April 2025*
 
-**🧙‍♂️ Top Engineering Achievements:**
-- **OpenAPI & Hono Core:** Built an OpenAPI-first REST API scaling seamlessly to the frontend via Zod schemas and automatic Scalar docs.
-- **React Native Architecture:** Built a pristine mobile codebase from scratch. Enforced strict folder scaling, atomic components, a unified Tailwind design system, and Storybook for elite code quality.
-- **Elite Developer Experience:** Wrote an interactive `bun setup` CLI wizard. It clones, sets up SSL certs, syncs environments, and starts the entire stack with a single command.
+Guidap ran on a PHP monolith. My job was to get the front end out of it, and to build what sells the tickets: the online shop and the till.
 
-<details>
-<summary><b>📜 Expand for Phase Log</b></summary>
-<br/>
+- **A shop inside websites we do not control.** I built it as a web component, with its styles isolated from the page. Its router keeps its place in the search parameters, so the address of the page stays the client's. [Read the case study](https://denis.guiraudet.fr/work/embeddable-commerce-component)
+- **A counter with a queue.** I built the till on the same order model as the shop, with barcode tickets, refunds and meal vouchers. [Read the case study](https://denis.guiraudet.fr/work/pos-and-payments)
+- **Three applications, three versions of the same button.** I led the move to a Vue 3, Vite and Nx monorepo with a shared UI kit: a change to a form control lands in one place.
+- **Several ways to log in.** I designed the move to Keycloak, to bring them down to one.
+- **A local setup that slowed everybody down.** I reworked the Docker environments and the internal tools. That never shows in a release note, and it is why the rest shipped at a good pace.
 
-| Year | Impact |
-|:---:|---|
-| <img src="https://img.shields.io/badge/2025-0D1117?style=for-the-badge&logoColor=FF6C2C" /> | **The Foundations**<br/><br/>Drafted the foundational product and technical specifications for the upcoming Guidap V2 platform.<br/>&nbsp; |
-| <img src="https://img.shields.io/badge/2026-0D1117?style=for-the-badge&logoColor=FF6C2C" /> | **The Next Era**<br/><br/>Acted as the technical bridge aligning product specs with absolute zero-to-one implementation for the new Guidap V2 multi-tenant app ecosystem. |
-</details>
+<br />
 
-<br/>
+## AirSaas
 
----
-<!-- ============================================== -->
-<!-- GUIDAP SECTION                                 -->
-<!-- ============================================== -->
+*Full-stack developer, apprenticeship, January to June 2021*
 
-<div align="center">
+A project management product. I brought Algolia search to the whole platform, and wrote my thesis on how search engines work. The rest of my time went into features in React and Django.
 
-### <img src="https://img.shields.io/badge/2018_-_2025-8ACE00?style=for-the-badge&logo=shield&logoColor=black" align="top" /> <a href="https://guidap.com/" target="_blank">Guidap</a>
-**Frontend Tech Lead / Full-Stack Engineer**
+<br />
 
-</div>
+## Guidap, for a month
 
----
+*Full-stack engineer, freelance, April 2021*
 
-> **The Great Refactor** <br/>
-> Climbed the ranks from frontend intern to leading a massive engineering transformation: strangling a PHP monolith and routing its veins into a decoupled V2 ecosystem.
+I built the booking module of the B2B platform, with its cart, in Vue.js and NestJS.
 
-**👨‍🏭 Major Encounters Cleared:**
-- **Embedded E-Commerce Web Component:** Engineered a standalone cart system that clients install on their websites as a web component. It autonomously loads the product catalog, drives the complete Add-to-Cart flow, and processes payments securely.
-- **Point of Sale (POS) Engine:** Built the entire cash register system from scratch. Handled the cart lifecycle, barcode ticket generation, virtual receipt printing, and complex payment loops (Ticket Restaurant, refunds).
-- **Keycloak SSO Architecture:** Designed the migration path and tenant structures to transition legacy monolith users to Keycloak, prior to the Frontend 2.0 project being sunset.
-- **Frontend 2.0 Monorepo:** Spearheaded the escape from legacy PHP views into a modern **Vue 3 & Vite** architecture, enforcing a strict UI kit.
+<br />
 
-<details>
-<summary><b>📜 Expand for 7-Year Phase Log</b></summary>
-<br/>
+## IoT Valley
 
-| Year | Impact |
-|:---:|---|
-| <img src="https://img.shields.io/badge/2018_-_2021-0D1117?style=for-the-badge&logoColor=8ACE00" /> | **Monolith Genesis**<br/><br/>Established core booking logic mechanisms and laid the groundwork for complex daily operations within the PHP monolith.<br/>&nbsp; |
-| <img src="https://img.shields.io/badge/2022-0D1117?style=for-the-badge&logoColor=8ACE00" /> | **Routing & Cart Implementation**<br/><br/>Designed the core cart system from scratch.<br/>Engineered a custom Vue router to handle routing by URL search parameters.<br/>&nbsp; |
-| <img src="https://img.shields.io/badge/2023-0D1117?style=for-the-badge&logoColor=8ACE00" /> | **Point of Sale Scaling**<br/><br/>Engineered robust Adyen payment flows, mapped API integrations, and stabilized production deployments.<br/>&nbsp; |
-| <img src="https://img.shields.io/badge/2024-0D1117?style=for-the-badge&logoColor=8ACE00" /> | **Frontend 2.0 Architecture**<br/><br/>Mentored the pivot toward a Vue 3 and Vite monorepo.<br/>Designed a shared UI Kit enforcing strict design standards between the customer frontend and superadmin.<br/>&nbsp; |
-| <img src="https://img.shields.io/badge/2025-0D1117?style=for-the-badge&logoColor=8ACE00" /> | **Authentication & Developer Experience**<br/><br/>Architected the Keycloak SSO migration path for Frontend 2.0 before the project was sunset.<br/>Overhauled the local developer experience with optimized Docker environments and internal tooling. |
-</details>
+*Full-stack engineer, apprenticeship then freelance, September 2019 to December 2020*
 
-<br/>
+Full-stack development in React and Django.
 
----
-<!-- ============================================== -->
-<!-- TUTORIAL ISLAND SECTION                        -->
-<!-- ============================================== -->
+<br />
 
-<div align="center">
+## Guidap, where it began
 
-### <img src="https://img.shields.io/badge/ORIGINS-FF6C2C?style=for-the-badge&logo=book&logoColor=white" align="top" /> Tutorial Island
-**Full-Stack Padawan / Academic Grind**
+*Front-end developer, internship then apprenticeship, May 2018 to July 2019*
 
-</div>
+My first years with bookings: the core booking logic and the screens of daily operations, in Vue.js inside the PHP monolith. The one I would later help to take apart.
 
----
+<br />
 
-> **Leveling Up the Tech Tree** <br/>
-> You don't queue straight into the Mythic raids. Before architecting multi-tenant SaaS platforms, I spent my early years grinding the core fundamentals of system design and collaborative engineering across internships and the academic circuit.
+## ISAE-SUPAERO
 
-<details>
-<summary><b>👨‍🌾 Expand for Early Tech Tree Unlocks</b></summary>
-<br/>
+*Software developer, internship, April to June 2017*
 
-| Year | Impact |
-|:---:|---|
-| <img src="https://img.shields.io/badge/2015_-_2020-0D1117?style=for-the-badge&logoColor=3178C6" /> | **The Academic Grind**<br/><br/>Achieved my **Master ICE** (*Informatique Collaborative en Entreprise*) at Jean Jaurès, after completing a Licence MIASHS and an IUT in Computer Science. Reached max level in foundational CS theories.<br/>&nbsp; |
-| <img src="https://img.shields.io/badge/2017-0D1117?style=for-the-badge&logoColor=3178C6" /> | **ISAE-SUPAERO**<br/><br/>First real boss fight. Dove into an existing codebase to upgrade a flight management software, developing new **VBA** features and rendering 3D graphics in **OpenGL**.<br/>&nbsp; |
-| <img src="https://img.shields.io/badge/2019_-_2021-0D1117?style=for-the-badge&logoColor=3178C6" /> | **AirSaas & IoT Valley**<br/><br/>Shipped production code in **React & Django** as a Full-Stack dev for <a href="https://www.airsaas.io/fr" target="_blank">AirSaas</a>. Authored an academic *mémoire* on search engine mechanics, and engineered **Algolia** integrations into the platform for data querying.<br/>&nbsp; |
-| <img src="https://img.shields.io/badge/Bonus-0D1117?style=for-the-badge&logoColor=3178C6" /> | **Certifications**<br/><br/>Unlocked the **AWS Certified Cloud Practitioner** badge. |
-</details>
+A research environment, and a flight management program that others had written. I added features to it in Visual Basic, and drew its 3D graphics with OpenGL.
 
-<br/>
+<br />
 
----
+## School
 
-<br/>
+Master ICE (collaborative IT in enterprise) and Licence MIASHS (math and computer science) at Université Toulouse Jean Jaurès, after a DUT in computer science at the IUT de Blagnac.
 
-<div align="center">
-  <a href="./README.md"><img src="https://img.shields.io/badge/⬅️_Return_to_Main_Profile-0D1117?style=for-the-badge&logoColor=white" border="0" alt="Return to Main Profile" /></a>
-  <br/><br/>
-</div>
+<br />
+
+[Back to my profile](README.md) · [Climb the mountain on my website](https://denis.guiraudet.fr/where-i-worked)
