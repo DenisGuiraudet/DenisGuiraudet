@@ -52,7 +52,7 @@ I built the booking module of the B2B platform, with its cart, in Vue.js and Nes
 
 ## IoT Valley
 
-*Full-stack engineer, apprenticeship then freelance, September 2019 to December 2020*
+*Full-stack engineer, freelance and apprenticeship, September 2019 to December 2020*
 
 Full-stack development in React and Django.
 
@@ -60,7 +60,7 @@ Full-stack development in React and Django.
 
 ## Guidap, where it began
 
-*Front-end developer, internship then apprenticeship, May 2018 to July 2019*
+*Front-end developer, apprenticeship and internship, May 2018 to July 2019*
 
 My first years with bookings: the core booking logic and the screens of daily operations, in Vue.js inside the PHP monolith. The one I would later help to take apart.
 

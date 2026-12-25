@@ -21,7 +21,8 @@ Here are three problems from that work, and how I solved them.
 
 **What it changed.** When the code and its documentation disagree, the build fails. We find out before an integrator does. A new engineer goes from a fresh clone to a running stack with one command.
 
-[Read the whole story](https://denis.guiraudet.fr/work/osmopolis-platform) · Osmopolis, founding team, since 2025 · <sub>TypeScript, Hono, Bun, Zod, MongoDB, React Native, Tailwind CSS, Storybook</sub>
+[Read the whole story](https://denis.guiraudet.fr/work/osmopolis-platform) · Osmopolis, founding team, since 2025<br />
+<sub>TypeScript, Hono, Bun, Zod, MongoDB, React Native, Tailwind CSS, Storybook</sub>
 
 <br />
 
@@ -35,7 +36,8 @@ Here are three problems from that work, and how I solved them.
 
 **What it changed.** The checkout looks the same whatever CSS it lands in, and the visitor never leaves the page. The same component serves the public and the resellers: prices, permissions and payment terms are configuration, so there is no second codebase to keep in sync.
 
-[Read the whole story](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [Try to break it](https://denis.guiraudet.fr/what-i-built/guidap) · Guidap, frontend tech lead, 2021 to 2025 · <sub>Vue 3, TypeScript, Web Components, Vite, Nx, NestJS, PostgreSQL</sub>
+[Read the whole story](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [Try to break it](https://denis.guiraudet.fr/what-i-built/guidap) · Guidap, frontend tech lead, 2021 to 2025<br />
+<sub>Vue 3, TypeScript, Web Components, Vite, Nx, NestJS, PostgreSQL</sub>
 
 <br />
 
@@ -49,7 +51,8 @@ Here are three problems from that work, and how I solved them.
 
 **What it changed.** A ticket bought online and one sold at the counter are the same thing when they reach the scanner at the door. Reports, refunds and capacity all read a single definition of an order.
 
-[Read the whole story](https://denis.guiraudet.fr/work/pos-and-payments) · [Serve three customers](https://denis.guiraudet.fr/what-i-built/guidap) · Guidap, frontend tech lead, 2021 to 2025 · <sub>Vue 3, TypeScript, NestJS, PostgreSQL, Adyen, Docker</sub>
+[Read the whole story](https://denis.guiraudet.fr/work/pos-and-payments) · [Serve three customers](https://denis.guiraudet.fr/what-i-built/guidap) · Guidap, frontend tech lead, 2021 to 2025<br />
+<sub>Vue 3, TypeScript, NestJS, PostgreSQL, Adyen, Docker</sub>
 
 <br />
 
