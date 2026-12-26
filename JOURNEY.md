@@ -16,7 +16,7 @@ Guidap and 4escape merged, and needed one platform for two sets of customers. I 
 - **A mobile app that is slow to review.** Looking at one button should not mean opening an app three screens deep. The React Native app is made of small components, and each one can be looked at alone in Storybook.
 - **Days lost on setup.** One command clones the projects, installs the certificates, syncs the environment and starts everything.
 
-[The full story](https://denis.guiraudet.fr/work/osmopolis-platform)
+[The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform)
 
 <br />
 
@@ -26,8 +26,8 @@ Guidap and 4escape merged, and needed one platform for two sets of customers. I 
 
 Guidap sells tickets for canoe trips, treetop parks and caves. I started there as an apprentice, on the core booking logic and the screens of daily operations, in Vue.js inside a PHP monolith. I came back in 2021 for a month as a freelancer, to build a booking module, then as frontend tech lead, to get the front end out of that same monolith.
 
-- **A shop inside websites we do not control.** I built it as a web component, with its styles isolated from the page. Its router keeps its place in the search parameters, so the address of the page stays the client's. [The full story](https://denis.guiraudet.fr/work/embeddable-commerce-component)
-- **A counter with a queue.** I built the till on the same order model as the shop, with barcode tickets, refunds and meal vouchers. [The full story](https://denis.guiraudet.fr/work/pos-and-payments)
+- **A shop inside websites we do not control.** I built it as a web component, with its styles isolated from the page. Its router keeps its place in the search parameters, so the address of the page stays the client's. [The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component)
+- **A counter with a queue.** I built the till on the same order model as the shop, with barcode tickets, refunds and meal vouchers. [The full story of the till](https://denis.guiraudet.fr/work/pos-and-payments)
 - **Three applications, three versions of the same button.** I led the move to a Vue 3, Vite and Nx monorepo with a shared UI kit: a change to a form control lands in one place.
 - **Several ways to log in.** I designed the move to Keycloak, to bring them down to one.
 - **A local setup that slowed everybody down.** I reworked the Docker environments and the internal tools. That never shows in a release note, and it is why the rest shipped at a good pace.

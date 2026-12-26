@@ -1,9 +1,11 @@
+<p>
 <a href="https://denis.guiraudet.fr">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="img/hero-still.webp" />
     <img src="img/hero.webp" width="100%" alt="Denis Guiraudet, full-stack engineer. A rabbit in a straw hat stands in front of its burrow, on an island made of small blocks. Visit my islands." />
   </picture>
 </a>
+</p>
 
 I'm a full-stack engineer in Toulouse. I build booking and ticketing software for escape rooms, karting tracks and adventure parks. I joined Guidap in 2018, and today I'm on the founding team of Osmopolis, the platform that came out of its merger with 4escape.
 
@@ -23,7 +25,7 @@ Guidap takes bookings for canoe trips and treetop parks, 4escape for escape room
 
 Today, when the code and the docs disagree, the build fails, and nobody finds out the hard way. A new engineer has everything running with one command.
 
-[The full story](https://denis.guiraudet.fr/work/osmopolis-platform) · [Change one field and see what breaks](https://denis.guiraudet.fr/what-i-built/osmopolis)<br />
+[The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform) · [Change one field and see what breaks](https://denis.guiraudet.fr/what-i-built/osmopolis)<br />
 <sub>Osmopolis, since 2025. TypeScript, Hono, Bun, Zod, MongoDB, React Native, Tailwind CSS, Storybook</sub>
 
 <br />
@@ -40,7 +42,7 @@ Parks sell their tickets on their own websites: WordPress, Wix, or something an 
 
 Today, the shop looks the same whatever page it lands in, and the visitor never leaves it.
 
-[The full story](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [Try to break it](https://denis.guiraudet.fr/what-i-built/guidap)<br />
+[The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [Try to break it](https://denis.guiraudet.fr/what-i-built/guidap)<br />
 <sub>Guidap, frontend tech lead, 2021 to 2025. Vue 3, TypeScript, Web Components, Vite, Nx, NestJS, PostgreSQL</sub>
 
 <br />
@@ -57,7 +59,7 @@ At a counter, the staff use the same three screens hundreds of times a day, and 
 
 Today, a ticket bought online and one sold at the counter are the same thing at the gate.
 
-[The full story](https://denis.guiraudet.fr/work/pos-and-payments) · [Serve three customers](https://denis.guiraudet.fr/what-i-built/guidap)<br />
+[The full story of the till](https://denis.guiraudet.fr/work/pos-and-payments) · [Serve three customers](https://denis.guiraudet.fr/what-i-built/guidap)<br />
 <sub>Guidap, frontend tech lead, 2021 to 2025. Vue 3, TypeScript, NestJS, PostgreSQL, Adyen, Docker</sub>
 
 <br />

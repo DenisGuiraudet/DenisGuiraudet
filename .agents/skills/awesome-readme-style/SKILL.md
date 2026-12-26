@@ -27,5 +27,6 @@ It shows what I did and how I solved it. A list of tools or of features sells no
 - The world of denis.guiraudet.fr: its voxel islands, the theme park, and the rabbit in a straw hat. Panels and speech balloons are the painted frames of the site (`app/islands/page/art/`: wood, gold and parchment), with its letters: Rakkas for what is large, Faustina for the rest.
 - One wide picture for each story. The rabbit says the problem in one line, and the `alt` text repeats it.
 - Pictures live in `img/`, as WebP with round, transparent corners, so that they fit the light and the dark theme. Stories are 1660 x 520 and the header is 1240 x 440. Letters stay readable on a phone, where a picture is about 360 pixels wide.
+- A link says where it leads, even when it is read alone: "The full story of the till", not "The full story" three times.
 - Something that moves also has a still version, for `prefers-reduced-motion`.
 - No badge walls, no statistics cards, nothing served by a third party: those break, and they say nothing about the work.
