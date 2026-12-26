@@ -15,7 +15,7 @@ Here are three problems from that work, and how I solved them.
 
 ## One platform for two merged companies
 
-<img src="img/osmopolis.webp" width="100%" alt="The rabbit stands by a giant calendar and says: two products, and they don't agree on what a booking is." />
+<img src="img/osmopolis.webp" width="100%" alt="The rabbit stands by a giant calendar and says: canoe trips and escape rooms, on one platform." />
 
 Guidap takes bookings for canoe trips and treetop parks, 4escape for escape rooms. After the merger, both had to end up on one platform, without any customer losing their history.
 

@@ -12,7 +12,7 @@ Je développe des logiciels pour les escape games, les kartings et les parcs d'a
 
 Trois problèmes que j'ai résolus en chemin :
 
-• Deux produits fusionnés, qui ne s'accordaient pas sur ce qu'est une réservation. Ils partagent maintenant une seule plateforme, multi-tenant dès le premier commit, où un seul schéma vérifie les requêtes, type le code et écrit la doc de l'API.
+• Le canoë et l'escape game sur une seule plateforme, après la fusion de Guidap et 4escape. Elle est pensée pour les deux depuis le premier commit, avec une API à laquelle les partenaires peuvent se fier.
 • Un tunnel d'achat qui devait vivre dans des sites que nous ne contrôlons pas. Il tient en une balise script, et garde la même tête quel que soit le CSS de la page.
 • Une caisse, avec la queue derrière. Elle partage un seul modèle de commande avec la boutique en ligne, donc les comptes tombent juste, et elle traite les remboursements et les titres-restaurant comme des cas normaux.
 

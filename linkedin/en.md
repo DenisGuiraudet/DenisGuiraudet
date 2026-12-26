@@ -12,7 +12,7 @@ I build software for escape rooms, karting tracks and adventure parks: bookings,
 
 Three problems I solved along the way:
 
-• Two merged products that did not agree on what a booking is. They now share one platform, multi-tenant from its first commit, where a single schema checks the requests, types the code and writes the API docs.
+• Canoe trips and escape rooms on one platform, after the merger of Guidap and 4escape. It has room for both since its first commit, and an API that partners can trust.
 • A checkout that had to live inside websites we do not control. It ships as one script tag, and looks the same whatever CSS it lands in.
 • A till with a queue behind it. It shares one order model with the online shop, so the reports add up, and it takes refunds and meal vouchers as normal cases.
 
