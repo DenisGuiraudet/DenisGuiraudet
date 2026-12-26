@@ -1,72 +1,82 @@
-# LinkedIn Profile — English
+# LinkedIn profile, English
 
 ## Headline
 
-Full-Stack Engineer · 7+ Years Experience · TypeScript · Vue · NestJS · React Native
+Product engineer, founding team at Osmopolis · Code architecture, internal tools, and AI agents that follow the house rules · TypeScript, Vue, Docker
 
 ---
 
 ## About
 
-Full-Stack Engineer with 7+ years scaling web apps — from escaping legacy systems to architecting multi-tenant SaaS.
-I follow a docs-driven, specs-first approach (API contracts, TypeScript interfaces) to ensure clean boundaries before writing business logic.
+I'm a product engineer with 8+ years of experience, on the founding team at Osmopolis. Escape rooms, karting tracks and adventure parks sell their tickets with the software I build, and I take it from the spec to the server.
 
-Core principles: Clean architecture, frictionless DX, and solid CI/CD.
-I use AI tools as daily multipliers, but system design and architecture stay mine. 
+What I'm best at:
+
+• Code architecture. One platform for canoe trips and escape rooms, after the merger of Guidap and 4escape: one way to build a feature, and an API that documents itself.
+• Internal tools. One command starts our whole stack, another one checks a machine and says how to fix it, and automatic tests buy from us every night. I also started the superadmin where the team runs the platform.
+• AI agents, tamed. I wrote about fifty skills that teach them our way of building, testing and naming things. They speed up the work, and the architecture stays my call.
+• Infrastructure, where I'm growing now: Docker, GitHub Actions, Argo CD, Keycloak, Ansible.
+
+Before that, at Guidap, I led the move from a PHP monolith to Vue 3, and built an online shop that fits into any website and a till on the same order model.
+
+I write the specs first, and I like tests that prove something.
+
+Try my projects: https://denis.guiraudet.fr
 
 ---
 
 ## Experience
 
-### Full-Stack Engineer — Guidap V2
-**May 2025 – Present**
+### Product Engineer (Founding Team), Osmopolis
+**May 2025 to present**
 
-Product and technical architecture from scratch for a multi-tenant SaaS platform.
-• OpenAPI-first REST API (Hono, Zod, auto-generated Scalar docs)
-• React Native mobile app (Tailwind, Storybook, atomic components)
-• Interactive onboarding CLI in Bun (SSL setup, env sync, full stack boot)
+Guidap and 4escape merged, and I joined the founding team to design and build one platform for all their customers.
 
-**Tech:** TypeScript, Hono, Bun, React Native, Tailwind CSS, MongoDB, Storybook
+• Architecture: every feature starts from the same base, with its permission, its inputs and its errors. The API documents itself, long exports run in the background, and a small Rust program merges the tickets of an order into one PDF.
+• Developer platform (Grandline): one command to start everything, a "doctor" that checks a machine and says how to fix it, tests that go through all the apps every night, and automated releases.
+• Superadmin: started from an empty folder. The health of each customer, permissions down to the button, statistics, queues and migrations.
+• AI agents: about fifty skills, a shared glossary, and tests that hold them to the rules.
 
----
-
-### Frontend Tech Lead / Full-Stack Engineer — Guidap
-**July 2021 – April 2025**
-
-Transition from a PHP monolith to a decoupled V2 ecosystem (Vue 3).
-• Embeddable e-commerce web component for B2B/B2C (catalog, cart, autonomous payment)
-• Full POS engine: cart lifecycle, barcode tickets, Adyen payment flows (refunds, meal vouchers)
-• Led the Frontend monorepo (Vue 3, Vite, Nx) and shared UI kit
-• Keycloak SSO migration and Docker DX optimization
-
-**Tech:** Vue 3, Nuxt, TypeScript, Vite, Nx, NestJS, PostgreSQL, Docker, Keycloak, Adyen
+**Tech:** TypeScript, Hono, Bun, Nuxt, React Native, MongoDB, ClickHouse, Docker, Playwright, GitHub Actions
 
 ---
 
-### Full-Stack Developer (Apprenticeship) — AirSaas
-**January 2021 – June 2021**
+### Frontend Tech Lead / Full-Stack Engineer, Guidap
+**July 2021 to April 2025**
+
+I led the front end from a PHP monolith to Vue 3, and built the online shop and the till.
+
+• A shop that fits into any website: a web component with isolated styles, from the catalog to the payment. Visitors book without leaving the page, and the same component serves the public and the resellers.
+• A till made for speed: one order model for the counter and the web, barcode tickets, and Adyen payments with refunds, partial refunds and meal vouchers.
+• One UI kit for three applications: a Vue 3, Vite and Nx monorepo, where a change lands everywhere at once.
+• My first steps in infrastructure: the Docker setup and tools of the team, the move to Keycloak single sign-on, build pipelines, and releases to production with Argo CD.
+
+**Tech:** Vue 3, Nuxt, TypeScript, Vite, Nx, NestJS, PostgreSQL, Docker, Keycloak, Argo CD, Adyen
+
+---
+
+### Full-Stack Developer (Apprenticeship), AirSaas
+**January 2021 to June 2021**
 France
 
-Full-stack development on a project management SaaS.
-• Platform-wide Algolia search integration
-• Core features in React and Django
+A project management product. I brought Algolia search to the whole platform, and built features in React and Django.
 
 **Tech:** React, Django, Python, Algolia
 
 ---
 
-### Full-Stack Engineer (Freelance) — Guidap
+### Full-Stack Engineer (Freelance), Guidap
 **April 2021**
 Toulouse, Occitanie, France
 
-Booking module with shopping cart for the B2B platform.
+I built the booking module of the B2B platform, with its cart.
 
 **Tech:** Vue.js, NestJS, JavaScript
 
 ---
 
-### Full-Stack Engineer (Freelance & Apprenticeship) — IoT Valley
-**September 2019 – December 2020**
+### Full-Stack Engineer (Freelance & Apprenticeship), IoT Valley
+**September 2019 to December 2020**
 Labège, Occitanie, France
 
 Full-stack development in React and Django.
@@ -75,24 +85,21 @@ Full-stack development in React and Django.
 
 ---
 
-### Front-End Developer (Apprenticeship & Internship) — Guidap
-**May 2018 – July 2019**
+### Front-End Developer (Apprenticeship & Internship), Guidap
+**May 2018 to July 2019**
 Labège, Occitanie, France
 
-• Core booking logic and daily operations for the PHP monolith (Vue.js).
-• Front-end views and components (Vue.js) within the PHP monolith.
+My first years with bookings: the core booking logic and the screens of daily operations, in Vue.js inside the PHP monolith.
 
 **Tech:** Vue.js, PHP, JavaScript
 
 ---
 
-### Software Developer (Internship) — ISAE-SUPAERO
-**April 2017 – June 2017**
+### Software Developer (Internship), ISAE-SUPAERO
+**April 2017 to June 2017**
 France
 
-Improvement of a flight management software in a research environment.
-• New features in Visual Basic on an existing codebase
-• 3D graphics rendering in OpenGL
+A research environment, and a flight management program that others had written. I added features to it in Visual Basic, and drew its 3D graphics with OpenGL.
 
 **Tech:** Visual Basic, OpenGL
 
@@ -100,34 +107,34 @@ Improvement of a flight management software in a research environment.
 
 ## Education
 
-### Master ICE — Collaborative IT in Enterprise
-**Université Toulouse Jean Jaurès** · 2019 – 2021
+### Master ICE, Collaborative IT in Enterprise
+**Université Toulouse Jean Jaurès** · 2019 to 2021
 Software engineering, enterprise systems, and collaborative technologies.
 
 ---
 
 ### Licence MIASHS
-**Université Toulouse Jean Jaurès** · 2015 – 2018
-Math and Computer Science.
+**Université Toulouse Jean Jaurès** · 2015 to 2018
+Math and computer science.
 
 ---
 
-### IUT Informatique
-**2015 – 2017**
+### DUT Informatique
+**IUT de Blagnac** · 2015 to 2017
 Algorithms, databases, networking, and software foundations.
 
 ---
 
 ## Projects
 
-### Personal Portfolio Website
-Gamified pixel-art portfolio (16-bit retro OS) in Nuxt. → https://denis.guiraudet.fr
+### Personal website
+A sea with islands to sail to, and projects to try when you land. Nuxt, and a voxel engine on WebGL 2. https://denis.guiraudet.fr
 
-### Minecraft Server
-Automated bare-metal deployment on OVH (Ansible, Docker, BlueMap, Portainer, Uptime Kuma).
+### Minecraft server
+From a bare OVH machine to a world you can play in, with a single Ansible playbook. Docker, BlueMap, Portainer, Uptime Kuma.
 
-### Media Center
-Complete local stack (Jellyfin, Sonarr, Radarr, Bazarr, Traefik, Grafana, Prometheus).
+### Media center
+A streaming service that I run myself. Jellyfin, Sonarr, Radarr, Bazarr, Traefik, Grafana, Prometheus.
 
-### Project Bac "Acquisition et restitution des données d'une voiture électrique"
-Android application processing vehicle telemetry data from onboard sensors, including speed, power, and battery remaining (Arduino, MIT App Inventor).
+### Car telemetry (high school project)
+An Android app that reads the sensors of an electric car: speed, power, and battery left. Arduino, MIT App Inventor.
