@@ -46,7 +46,7 @@ Osmopolis is made of several projects that run together. Grandline, our internal
 - **A doctor on call.** Another command examines the machine, from Docker to the phone simulators, and gives the cure for what it finds.
 - **A customer who shops every night.** Automatic tests go through all the apps the way a customer would, down to a gift card bought online and spent on an order.
 
-**The result:** a new engineer is ready to code with one command, and a report says every morning whether customers can still buy.
+**The result:** a new engineer is ready to code with one command, and every morning a report confirms that customers can buy.
 
 <sub>Osmopolis, since 2025. Bun, TypeScript, Docker, Playwright, GitHub Actions, VitePress</sub>
 
