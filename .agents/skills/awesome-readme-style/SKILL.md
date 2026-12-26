@@ -9,11 +9,14 @@ description: How this GitHub profile speaks and looks. Read before changing READ
 
 It shows a recruiter what I did and how I solved it. A list of tools or of features sells nobody.
 
+The profile is a product engineer's: someone who takes a product from the spec to the server. It leads with code architecture, internal tools for developers, the superadmin, AI agents that follow the house rules, and a growing interest in infrastructure. Specs, tests and performance run through all of it.
+
 - The first lines answer what a recruiter asks first: which job, how many years, what for, where, in which languages. The CV, LinkedIn and the email are right below.
 - Each piece of work is a short story: what was needed and what I built, in two sentences, then three bullet points, then **The result**. Its title says what the thing does for people.
 - Three bullet points, never a wall of them: they are there to be skimmed.
 - Tools come last, on one small line, so that a recruiter can still search for them.
-- Only facts that denis.guiraudet.fr also gives: the resume and the three case studies. No invented number, no invented reason.
+- Only facts that denis.guiraudet.fr gives (the resume and the three case studies), or that my own commits and pull requests show. No invented number, no invented reason, and nothing that a teammate made.
+- The code of the companies is private and this page is public. Stay at the level of a resume: no address, no customer, no security detail, no feature that is not out yet.
 
 ## How it speaks
 
@@ -21,7 +24,7 @@ It shows a recruiter what I did and how I solved it. A list of tools or of featu
 - First person, plain words, short sentences. A visitor who does not code should follow the problem.
 - A little of what I like (One Piece, World of Warcraft) is welcome where it is natural, once per page at most.
 - No emoji, no em dash, no "passionate developer".
-- AI multiplies the work. The architecture decisions are mine.
+- An AI tamer, not a vibe coder: what I know is what makes the agents good. The architecture decisions are mine.
 - No phone number, no address.
 
 ## How it looks

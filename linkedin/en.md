@@ -2,21 +2,24 @@
 
 ## Headline
 
-Full-stack engineer, founding team at Osmopolis · Bookings, online shops and tills for the leisure industry · TypeScript, Vue, React Native
+Product engineer, founding team at Osmopolis · Code architecture, internal tools, and AI agents that follow the house rules · TypeScript, Vue, Docker
 
 ---
 
 ## About
 
-I build software for escape rooms, karting tracks and adventure parks: bookings, online shops and tills. 8+ years in, now on the founding team at Osmopolis.
+I'm a product engineer with 8+ years of experience, on the founding team at Osmopolis. Escape rooms, karting tracks and adventure parks sell their tickets with the software I build, and I take it from the spec to the server.
 
-Three problems I solved along the way:
+What I'm best at:
 
-• Canoe trips and escape rooms on one platform, after the merger of Guidap and 4escape. It has room for both since its first commit, and an API that partners can trust.
-• A checkout that had to live inside websites we do not control. It ships as one script tag, and looks the same whatever CSS it lands in.
-• A till with a queue behind it. It shares one order model with the online shop, so the reports add up, and it takes refunds and meal vouchers as normal cases.
+• Code architecture. One platform for canoe trips and escape rooms, after the merger of Guidap and 4escape: one way to build a feature, and an API that documents itself.
+• Internal tools. One command starts our whole stack, another one checks a machine and says how to fix it, and automatic tests buy from us every night. I also started the superadmin where the team runs the platform.
+• AI agents, tamed. I wrote about fifty skills that teach them our way of building, testing and naming things. They speed up the work, and the architecture stays my call.
+• Infrastructure, where I'm growing now: Docker, GitHub Actions, Argo CD, Keycloak, Ansible.
 
-I write the specs first, and I fix the process before I fix the bug. AI tools multiply what I do every day. The architecture stays mine.
+Before that, at Guidap, I led the move from a PHP monolith to Vue 3, and built an online shop that fits into any website and a till on the same order model.
+
+I write the specs first, and I like tests that prove something.
 
 Try my projects: https://denis.guiraudet.fr
 
@@ -24,30 +27,31 @@ Try my projects: https://denis.guiraudet.fr
 
 ## Experience
 
-### Full-Stack Engineer (Founding Team), Osmopolis
+### Product Engineer (Founding Team), Osmopolis
 **May 2025 to present**
 
-Guidap and 4escape merged, and needed one platform for two sets of customers.
+Guidap and 4escape merged, and I joined the founding team to design and build one platform for all their customers.
 
-• The problem: two data models, and one API for a back office, a mobile app and outside integrators.
-• What I did: an OpenAPI-first API where one Zod schema gives the validation, the types and the docs. A React Native app on that same contract. A CLI that sets up the whole stack.
-• What it changed: when code and docs disagree, the build fails. A new engineer goes from a fresh clone to a running stack with one command.
+• Architecture: every feature starts from the same base, with its permission, its inputs and its errors. The API documents itself, long exports run in the background, and a small Rust program merges the tickets of an order into one PDF.
+• Developer platform (Grandline): one command to start everything, a "doctor" that checks a machine and says how to fix it, tests that go through all the apps every night, and automated releases.
+• Superadmin: started from an empty folder. The health of each customer, permissions down to the button, statistics, queues and migrations.
+• AI agents: about fifty skills, a shared glossary, and tests that hold them to the rules.
 
-**Tech:** TypeScript, Hono, Bun, React Native, Tailwind CSS, MongoDB, Storybook
+**Tech:** TypeScript, Hono, Bun, Nuxt, React Native, MongoDB, ClickHouse, Docker, Playwright, GitHub Actions
 
 ---
 
 ### Frontend Tech Lead / Full-Stack Engineer, Guidap
 **July 2021 to April 2025**
 
-Guidap ran on a PHP monolith. I led the front end out of it, and built the online shop and the till.
+I led the front end from a PHP monolith to Vue 3, and built the online shop and the till.
 
-• A shop inside other people's websites: a web component with isolated styles, from the catalog to the payment. The visitor never leaves the page, and the same component serves the public and the resellers.
-• A till with a queue behind it: one order model for the counter and the web, barcode tickets, and Adyen payments with refunds, partial refunds and meal vouchers.
-• Three applications, three versions of the same button: a Vue 3, Vite and Nx monorepo with a shared UI kit, so a change lands in one place.
-• Several ways to log in: I designed the move to Keycloak single sign-on, to bring them down to one.
+• A shop that fits into any website: a web component with isolated styles, from the catalog to the payment. Visitors book without leaving the page, and the same component serves the public and the resellers.
+• A till made for speed: one order model for the counter and the web, barcode tickets, and Adyen payments with refunds, partial refunds and meal vouchers.
+• One UI kit for three applications: a Vue 3, Vite and Nx monorepo, where a change lands everywhere at once.
+• My first steps in infrastructure: the Docker setup and tools of the team, the move to Keycloak single sign-on, build pipelines, and releases to production with Argo CD.
 
-**Tech:** Vue 3, Nuxt, TypeScript, Vite, Nx, NestJS, PostgreSQL, Docker, Keycloak, Adyen
+**Tech:** Vue 3, Nuxt, TypeScript, Vite, Nx, NestJS, PostgreSQL, Docker, Keycloak, Argo CD, Adyen
 
 ---
 

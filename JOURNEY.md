@@ -8,13 +8,15 @@ From an internship on flight software to the founding team of a booking platform
 
 ## Osmopolis, founding team
 
-*Full-stack engineer, since May 2025*
+*Product engineer, since May 2025*
 
-Guidap and 4escape merged, and wanted one platform for all their customers. I worked on the product and technical specs before the first commit, then built the API, the mobile app and the tools around them.
+Guidap and 4escape merged, and wanted one platform for all their customers. I worked on the product and technical specs, then on the API, the apps, and the tools around them.
 
-- **Documentation that is always right.** The API writes its own: the validation, the types and the docs all come from one place in the code.
+- **An architecture that repeats well.** Every feature starts from the same base, with its permission, its inputs and its errors. The API writes its own documentation from there.
+- **Grandline, the developer platform.** One command starts the whole stack, another one checks a machine and says how to fix it, and tests go through all the apps every night.
+- **The superadmin.** I started it from an empty folder: the health of each customer, permissions, statistics, and all that the team needs to run the platform.
+- **AI agents that know the house.** About fifty skills, a shared glossary, and tests that hold them to it.
 - **A mobile app that is quick to review.** The React Native app is made of small components, and each one can be looked at alone in Storybook.
-- **Up and running on day one.** One command clones the projects, installs the certificates, syncs the environment and starts everything.
 
 [The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform)
 
@@ -30,7 +32,7 @@ Guidap sells tickets for canoe trips, treetop parks and caves. I started there a
 - **A till that keeps the queue moving.** I built it on the same order model as the shop, with barcode tickets, refunds and meal vouchers. [The full story of the till](https://denis.guiraudet.fr/work/pos-and-payments)
 - **One UI kit for three applications.** I led the move to a Vue 3, Vite and Nx monorepo, where a change to a button or a form lands everywhere at once.
 - **One way to log in.** I designed the move to Keycloak, to replace the several there were.
-- **A dev setup that helps the whole team ship.** I reworked the Docker environments and the internal tools, and that is why the rest shipped at a good pace.
+- **My first steps in infrastructure.** I reworked the Docker setup and the internal tools of the team, and that is why the rest shipped at a good pace. Then came the build pipelines, and releases to production with Argo CD.
 
 <br />
 
