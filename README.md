@@ -7,9 +7,14 @@
 </a>
 </p>
 
-I'm a full-stack engineer in Toulouse. I build booking and ticketing software for escape rooms, karting tracks and adventure parks. I joined Guidap in 2018, and today I'm on the founding team of Osmopolis, the platform that came out of its merger with 4escape.
+**I'm a full-stack engineer with 8+ years of experience, on the founding team of Osmopolis.** Escape rooms, karting tracks and adventure parks sell their tickets with the software I build. I take it all the way: the specs, the API, the web and mobile apps, and the tools that help a team ship.
 
-Here are three problems from that work, and how I solved them.
+- **Today:** building Osmopolis from its first commit, after the merger of Guidap and 4escape.
+- **Before:** frontend tech lead at Guidap for almost four years. I led the move from a PHP monolith to Vue 3.
+- **Strongest in:** TypeScript, Vue and Nuxt, NestJS and Hono, Bun and Node.js, Docker, CI/CD.
+- **Based in:** Toulouse, France. I work in French and English.
+
+**[Read my CV](https://denis.guiraudet.fr/cv)** · **[Find me on LinkedIn](https://www.linkedin.com/in/denis-guiraudet/)** · **[Write me an email](mailto:guiraudet@live.fr)**
 
 <br />
 
@@ -17,60 +22,50 @@ Here are three problems from that work, and how I solved them.
 
 <img src="img/osmopolis.webp" width="100%" alt="The rabbit stands by a giant calendar and says: canoe trips and escape rooms, on one platform." />
 
-Guidap takes bookings for canoe trips and treetop parks, 4escape for escape rooms. After the merger, both had to end up on one platform, without any customer losing their history.
+Guidap takes bookings for canoe trips and treetop parks, 4escape for escape rooms. When they merged, I joined the founding team to design and build the platform that brings them together.
 
-- **Room for both from the first commit,** because adding it later costs far more.
-- **An API that partners can trust:** its documentation comes out of the code, so it never goes out of date.
-- **A mobile app** in React Native, next to the web back office.
+- **Made for both from the first commit.** The platform is multi-tenant by design, so every customer can move in and keep their history.
+- **An API that partners can trust.** Its documentation is generated from the code, so it is always up to date.
+- **A mobile app** in React Native, built on that same API.
 
-Today, customers of both products move to a platform that was designed for them, and a new engineer has it running with one command.
+**The result:** customers of both companies move to a platform designed for them, and a new engineer gets it running with one command.
 
-[The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform) · [Change one field and see what breaks](https://denis.guiraudet.fr/what-i-built/osmopolis)<br />
-<sub>Osmopolis, since 2025. TypeScript, Hono, Bun, Zod, MongoDB, React Native, Tailwind CSS, Storybook</sub>
+[The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform) · [Play with the API](https://denis.guiraudet.fr/what-i-built/osmopolis)<br />
+<sub>Osmopolis, founding team, since 2025. TypeScript, Hono, Bun, Zod, MongoDB, React Native, Tailwind CSS, Storybook</sub>
 
 <br />
 
-## A ticket shop inside other people's websites
+## A ticket shop that fits into any website
 
-<img src="img/shop.webp" width="100%" alt="The rabbit stands by a giant shopping bag and says: my ticket shop, in a page with someone else's CSS." />
+<img src="img/shop.webp" width="100%" alt="The rabbit stands by a giant shopping bag and says: one script tag, and any website sells tickets." />
 
-Parks sell their tickets on their own websites: WordPress, Wix, or something an agency made by hand in 2014. The checkout had to live in those pages, and an iframe looks bolted on, right when the visitor decides whether to trust it with a card number.
+Parks want to sell tickets on their own website, whoever made it and whatever it runs on. I built a shop that lives right inside the page, so visitors choose, book and pay without ever leaving the park's site.
 
-- **One script tag:** a whole Vue 3 application runs in the page, from the catalog to the payment.
-- **Styles sealed off** from the page, and tested on real client sites, where every surprising bug came from.
-- **One shop for the public and for resellers:** prices, permissions and payment terms are settings.
+- **Quick to install.** One script tag brings the whole shop, from the catalog to the payment.
+- **At home everywhere.** Its look is sealed off from the page around it, and tested on real client sites.
+- **One shop for everyone.** The public and the resellers use the same one, each with their own prices and terms.
 
-Today, the shop looks the same whatever page it lands in, and the visitor never leaves it.
+**The result:** parks sell on the site they already have, with a checkout that looks right on WordPress, on Wix, or on a page made by hand.
 
-[The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [Try to break it](https://denis.guiraudet.fr/what-i-built/guidap)<br />
+[The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [Try to break the shop](https://denis.guiraudet.fr/what-i-built/guidap)<br />
 <sub>Guidap, frontend tech lead, 2021 to 2025. Vue 3, TypeScript, Web Components, Vite, Nx, NestJS, PostgreSQL</sub>
 
 <br />
 
-## A till with a queue behind it
+## A till that keeps the queue moving
 
-<img src="img/till.webp" width="100%" alt="The rabbit stands by a giant cash register and says: there is a queue. It has to be fast, vouchers and all." />
+<img src="img/till.webp" width="100%" alt="The rabbit stands by a giant cash register and says: cards, vouchers, refunds, and a queue that keeps moving." />
 
-At a counter, the staff use the same three screens hundreds of times a day, and work around anything slow. A separate application would have shipped sooner, but then online and counter sales drift apart, and the reports stop adding up.
+At the counter, the staff use the same three screens hundreds of times a day, with people waiting. I built them a till made for speed, on the same foundations as the online shop.
 
-- **One order model** behind the shop and the till.
-- **Refunds, partial refunds and meal vouchers** as normal cases, from the start. Cards go through Adyen.
-- **A screen made for speed,** and tickets with a barcode.
+- **One order model** for the shop and the till, so the reports always add up.
+- **Ready for real life at the counter:** cards through Adyen, meal vouchers, full and partial refunds.
+- **Tickets with a barcode,** the same online and on site.
 
-Today, a ticket bought online and one sold at the counter are the same thing at the gate.
+**The result:** a ticket bought online and one sold at the counter are the same thing at the gate, and in every report.
 
 [The full story of the till](https://denis.guiraudet.fr/work/pos-and-payments) · [Serve three customers](https://denis.guiraudet.fr/what-i-built/guidap)<br />
 <sub>Guidap, frontend tech lead, 2021 to 2025. Vue 3, TypeScript, NestJS, PostgreSQL, Adyen, Docker</sub>
-
-<br />
-
-## On my own time
-
-<img src="img/park.webp" width="100%" alt="The square of a theme park made of small blocks: a merry-go-round, a crowd, and a roller coaster that starts in the mouth of a giant rabbit. A signpost shows the way to five lands." />
-
-- **[My website](https://denis.guiraudet.fr)** is a small sea: you sail from island to island, and try my projects when you land. Finish the tour, and a theme park comes up, with a land for each thing I like: World of Warcraft, anime, tabletop RPGs, Counter-Strike, SimCity and Civilization. It's also where I test what AI can do, so it gets replaced often.
-- **[My Minecraft server](https://denis.guiraudet.fr/what-i-built/minecraft-server)** goes from a bare machine to a playable world with one Ansible playbook.
-- **[My media center](https://denis.guiraudet.fr/what-i-built/media-center)** is my own streaming service: Jellyfin plays, Sonarr and Radarr tidy the shelves, Grafana tells me how it is doing.
 
 <br />
 
@@ -78,12 +73,22 @@ Today, a ticket bought online and one sold at the counter are the same thing at 
 
 - **Specs first.** I settle how the parts fit together before I write any business logic.
 - **AI every day.** It speeds me up. The architecture stays my call.
-- **Easy to pick up.** Clean code, solid CI/CD, and nothing that slows down the next developer.
+- **Easy to pick up.** Clean code, solid CI/CD, and everything the next developer needs to get going.
 
-The rest of the road, from an internship on flight software to a founding team, is in [my journey](JOURNEY.md).
+From an internship on flight software to a founding team: the whole road is in [my journey](JOURNEY.md).
+
+<br />
+
+## On my own time
+
+<img src="img/park.webp" width="100%" alt="The square of a theme park made of small blocks: a merry-go-round, a crowd, and a roller coaster that starts in the mouth of a giant rabbit. A signpost shows the way to five lands." />
+
+- **[My website](https://denis.guiraudet.fr)** is a set of islands in 3D. You sail from one to the next, and try my projects when you land. Finish the tour and a theme park opens, with a land for each thing I like: World of Warcraft, anime, tabletop RPGs, Counter-Strike, SimCity and Civilization. It's also where I test what AI can do.
+- **[My Minecraft server](https://denis.guiraudet.fr/what-i-built/minecraft-server)** goes from a bare machine to a playable world with one Ansible playbook.
+- **[My media center](https://denis.guiraudet.fr/what-i-built/media-center)** is a streaming service that I run myself, with Jellyfin, Traefik and Grafana.
 
 <br />
 
 <a href="mailto:guiraudet@live.fr"><img src="img/contact.webp" width="100%" alt="At night, under a lighthouse, the rabbit says: your turn! Write to me." /></a>
 
-Web architecture, the best One Piece arc, or my WoW main: [write me an email](mailto:guiraudet@live.fr), or find me on [LinkedIn](https://www.linkedin.com/in/denis-guiraudet/). In a hurry? Here is [my CV](https://denis.guiraudet.fr/cv), also [in French](https://denis.guiraudet.fr/fr/cv).
+A product to build, a question about any of this, or the best One Piece arc: [write me an email](mailto:guiraudet@live.fr), or say hello on [LinkedIn](https://www.linkedin.com/in/denis-guiraudet/). My CV is [in English](https://denis.guiraudet.fr/cv) and [in French](https://denis.guiraudet.fr/fr/cv).

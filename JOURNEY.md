@@ -2,7 +2,7 @@
 
 # My journey
 
-From an internship on flight software to the founding team of a booking platform. The latest comes first, and each step says what there was to solve.
+From an internship on flight software to the founding team of a booking platform. The latest comes first, with what I built at each step.
 
 <br />
 
@@ -10,11 +10,11 @@ From an internship on flight software to the founding team of a booking platform
 
 *Full-stack engineer, since May 2025*
 
-Guidap and 4escape merged, and needed one platform for two sets of customers. I worked on the product and technical specs before the first commit, then built the API, the mobile app and the tools around them.
+Guidap and 4escape merged, and wanted one platform for all their customers. I worked on the product and technical specs before the first commit, then built the API, the mobile app and the tools around them.
 
-- **Docs that go stale.** On the product I came from, the truth about an endpoint lived in three places. Here the validation, the types and the documentation all come from one Zod schema.
-- **A mobile app that is slow to review.** Looking at one button should not mean opening an app three screens deep. The React Native app is made of small components, and each one can be looked at alone in Storybook.
-- **Days lost on setup.** One command clones the projects, installs the certificates, syncs the environment and starts everything.
+- **Documentation that is always right.** The API writes its own: the validation, the types and the docs all come from one place in the code.
+- **A mobile app that is quick to review.** The React Native app is made of small components, and each one can be looked at alone in Storybook.
+- **Up and running on day one.** One command clones the projects, installs the certificates, syncs the environment and starts everything.
 
 [The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform)
 
@@ -24,13 +24,13 @@ Guidap and 4escape merged, and needed one platform for two sets of customers. I 
 
 *May 2018 to July 2019, then 2021 to April 2025*
 
-Guidap sells tickets for canoe trips, treetop parks and caves. I started there as an apprentice, on the core booking logic and the screens of daily operations, in Vue.js inside a PHP monolith. I came back in 2021 for a month as a freelancer, to build a booking module, then as frontend tech lead, to get the front end out of that same monolith.
+Guidap sells tickets for canoe trips, treetop parks and caves. I started there as an apprentice, on the core booking logic and the screens of daily operations, in Vue.js inside a PHP monolith. I came back in 2021 for a month as a freelancer, to build a booking module, then as frontend tech lead, to lead the front end from that monolith to Vue 3.
 
-- **A shop inside websites we do not control.** I built it as a web component, with its styles isolated from the page. Its router keeps its place in the search parameters, so the address of the page stays the client's. [The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component)
-- **A counter with a queue.** I built the till on the same order model as the shop, with barcode tickets, refunds and meal vouchers. [The full story of the till](https://denis.guiraudet.fr/work/pos-and-payments)
-- **Three applications, three versions of the same button.** I led the move to a Vue 3, Vite and Nx monorepo with a shared UI kit: a change to a form control lands in one place.
-- **Several ways to log in.** I designed the move to Keycloak, to bring them down to one.
-- **A local setup that slowed everybody down.** I reworked the Docker environments and the internal tools. That never shows in a release note, and it is why the rest shipped at a good pace.
+- **A ticket shop that fits into any website.** I built it as a web component, with its styles sealed off from the page. One script tag brings all of it, from the catalog to the payment. [The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component)
+- **A till that keeps the queue moving.** I built it on the same order model as the shop, with barcode tickets, refunds and meal vouchers. [The full story of the till](https://denis.guiraudet.fr/work/pos-and-payments)
+- **One UI kit for three applications.** I led the move to a Vue 3, Vite and Nx monorepo, where a change to a button or a form lands everywhere at once.
+- **One way to log in.** I designed the move to Keycloak, to replace the several there were.
+- **A dev setup that helps the whole team ship.** I reworked the Docker environments and the internal tools, and that is why the rest shipped at a good pace.
 
 <br />
 
@@ -46,7 +46,7 @@ Nearly two years on a project management tool, in React and Django. I brought Al
 
 *Software developer, internship, April to June 2017*
 
-A research environment, and a flight management program that others had written. I added features to it in Visual Basic, and drew its 3D graphics with OpenGL.
+My first internship, in a research environment: new features for a flight management program in Visual Basic, and its 3D graphics in OpenGL.
 
 <br />
 

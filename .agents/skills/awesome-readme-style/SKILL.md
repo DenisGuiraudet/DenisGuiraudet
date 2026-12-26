@@ -7,15 +7,17 @@ description: How this GitHub profile speaks and looks. Read before changing READ
 
 ## What it is for
 
-It shows what I did and how I solved it. A list of tools or of features sells nobody.
+It shows a recruiter what I did and how I solved it. A list of tools or of features sells nobody.
 
-- Each piece of work is a short story: the problem in two sentences, how I solved it in three bullet points, and what is true today because of it. Start from what was hard.
+- The first lines answer what a recruiter asks first: which job, how many years, what for, where, in which languages. The CV, LinkedIn and the email are right below.
+- Each piece of work is a short story: what was needed and what I built, in two sentences, then three bullet points, then **The result**. Its title says what the thing does for people.
 - Three bullet points, never a wall of them: they are there to be skimmed.
 - Tools come last, on one small line, so that a recruiter can still search for them.
 - Only facts that denis.guiraudet.fr also gives: the resume and the three case studies. No invented number, no invented reason.
 
 ## How it speaks
 
+- Positive: say what works now and who gains from it, not what was broken or who disagreed. "One way to log in", not "Several ways to log in".
 - First person, plain words, short sentences. A visitor who does not code should follow the problem.
 - A little of what I like (One Piece, World of Warcraft) is welcome where it is natural, once per page at most.
 - No emoji, no em dash, no "passionate developer".
