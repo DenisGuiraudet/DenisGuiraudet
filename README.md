@@ -9,7 +9,7 @@
 
 **I'm a full-stack engineer with 8+ years of experience, on the founding team of Osmopolis.** Escape rooms, karting tracks and adventure parks sell their tickets with the software I build. I take it all the way: the specs, the API, the web and mobile apps, and the tools that help a team ship.
 
-- **Today:** building Osmopolis from its first commit, after the merger of Guidap and 4escape.
+- **Today:** building Osmopolis since its first commit. It is the platform that came out of the merger of Guidap and 4escape.
 - **Before:** frontend tech lead at Guidap for almost four years. I led the move from a PHP monolith to Vue 3.
 - **Strongest in:** TypeScript, Vue and Nuxt, NestJS and Hono, Bun and Node.js, Docker, CI/CD.
 - **Based in:** Toulouse, France. I work in French and English.
