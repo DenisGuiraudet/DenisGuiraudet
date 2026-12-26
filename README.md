@@ -17,13 +17,13 @@ Here are three problems from that work, and how I solved them.
 
 <img src="img/osmopolis.webp" width="100%" alt="The rabbit stands by a giant calendar and says: two products, and they don't agree on what a booking is." />
 
-Guidap takes bookings for canoe trips and treetop parks, 4escape for escape rooms. After the merger, everyone had to end up on one platform, and a back office, a mobile app and outside partners all rely on its API.
+Guidap takes bookings for canoe trips and treetop parks, 4escape for escape rooms. After the merger, both had to end up on one platform, without any customer losing their history.
 
-- **One schema, three jobs:** it checks the requests, types the code and writes the docs.
-- **A React Native app** built on that same contract.
-- **A setup tool** that starts the whole stack.
+- **Room for both from the first commit,** because adding it later costs far more.
+- **An API that partners can trust:** its documentation comes out of the code, so it never goes out of date.
+- **A mobile app** in React Native, next to the web back office.
 
-Today, when the code and the docs disagree, the build fails, and nobody finds out the hard way. A new engineer has everything running with one command.
+Today, customers of both products move to a platform that was designed for them, and a new engineer has it running with one command.
 
 [The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform) · [Change one field and see what breaks](https://denis.guiraudet.fr/what-i-built/osmopolis)<br />
 <sub>Osmopolis, since 2025. TypeScript, Hono, Bun, Zod, MongoDB, React Native, Tailwind CSS, Storybook</sub>
