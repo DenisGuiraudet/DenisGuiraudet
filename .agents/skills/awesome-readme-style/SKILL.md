@@ -9,7 +9,8 @@ description: How this GitHub profile speaks and looks. Read before changing READ
 
 It shows what I did and how I solved it. A list of tools or of features sells nobody.
 
-- Each piece of work is a short story: **the problem**, **how I solved it**, **what it changed**. Start from what was hard, and end with what is true today because of the work.
+- Each piece of work is a short story: the problem in two sentences, how I solved it in three bullet points, and what is true today because of it. Start from what was hard.
+- Three bullet points, never a wall of them: they are there to be skimmed.
 - Tools come last, on one small line, so that a recruiter can still search for them.
 - Only facts that denis.guiraudet.fr also gives: the resume and the three case studies. No invented number, no invented reason.
 
@@ -23,8 +24,8 @@ It shows what I did and how I solved it. A list of tools or of features sells no
 
 ## How it looks
 
-- The world of denis.guiraudet.fr: its voxel islands, and the rabbit in a straw hat. Panels and speech bubbles are drawn like the interface of a video game: paper `#fffaf0`, ink `#2c2939`, corners cut in steps, letters in Rubik.
+- The world of denis.guiraudet.fr: its voxel islands, the theme park, and the rabbit in a straw hat. Panels and speech balloons are the painted frames of the site (`app/islands/page/art/`: wood, gold and parchment), with its letters: Rakkas for what is large, Faustina for the rest.
 - One wide picture for each story. The rabbit says the problem in one line, and the `alt` text repeats it.
-- Pictures live in `img/`, as WebP with transparent corners, so that they fit the light and the dark theme. Stories are 1660 x 520 and the header is 1240 x 440. Letters stay readable on a phone, where a picture is about 360 pixels wide.
+- Pictures live in `img/`, as WebP with round, transparent corners, so that they fit the light and the dark theme. Stories are 1660 x 520 and the header is 1240 x 440. Letters stay readable on a phone, where a picture is about 360 pixels wide.
 - Something that moves also has a still version, for `prefers-reduced-motion`.
 - No badge walls, no statistics cards, nothing served by a third party: those break, and they say nothing about the work.

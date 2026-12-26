@@ -1,43 +1,47 @@
 <a href="https://denis.guiraudet.fr">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="img/hero-still.webp" />
-    <img src="img/hero.webp" width="100%" alt="Denis Guiraudet, full-stack engineer in Toulouse. A rabbit in a straw hat waves in front of its burrow, on a voxel island. Visit my islands." />
+    <img src="img/hero.webp" width="100%" alt="Denis Guiraudet, full-stack engineer. A rabbit in a straw hat stands in front of its burrow, on an island made of small blocks. Visit my islands." />
   </picture>
 </a>
 
-I build software for escape rooms, karting tracks and adventure parks: bookings, online shops and tills. 8+ years in, now on the founding team at Osmopolis.
+I'm a full-stack engineer in Toulouse. I build booking and ticketing software for escape rooms, karting tracks and adventure parks. I joined Guidap in 2018, and today I'm on the founding team of Osmopolis, the platform that came out of its merger with 4escape.
 
 Here are three problems from that work, and how I solved them.
 
 <br />
 
-## One platform for two merged products
+## One platform for two merged companies
 
-<img src="img/osmopolis.webp" width="100%" alt="The rabbit sits on a giant calendar and says: two products, and they don't agree on what a booking is." />
+<img src="img/osmopolis.webp" width="100%" alt="The rabbit stands by a giant calendar and says: two products, and they don't agree on what a booking is." />
 
-**The problem.** Guidap and 4escape merged. Two customer bases had to end up on one platform without losing their history, and the two products disagreed on things as basic as what a booking is. The same API also had to serve a back office, a mobile app, and integrators who cannot read our code.
+Guidap takes bookings for canoe trips and treetop parks, 4escape for escape rooms. After the merger, everyone had to end up on one platform, and a back office, a mobile app and outside partners all rely on its API.
 
-**How I solved it.** The platform is multi-tenant from its first commit, because adding that later costs far more. For the API, I made one Zod schema do three jobs: check the requests, type the code, and write the documentation. The React Native app is built on that same contract. Then I wrote a CLI that sets up the certificates, the environment and the whole stack.
+- **One schema, three jobs:** it checks the requests, types the code and writes the docs.
+- **A React Native app** built on that same contract.
+- **A setup tool** that starts the whole stack.
 
-**What it changed.** When the code and its documentation disagree, the build fails. We find out before an integrator does. A new engineer goes from a fresh clone to a running stack with one command.
+Today, when the code and the docs disagree, the build fails, and nobody finds out the hard way. A new engineer has everything running with one command.
 
-[Read the whole story](https://denis.guiraudet.fr/work/osmopolis-platform) · Osmopolis, founding team, since 2025<br />
-<sub>TypeScript, Hono, Bun, Zod, MongoDB, React Native, Tailwind CSS, Storybook</sub>
+[The full story](https://denis.guiraudet.fr/work/osmopolis-platform) · [Change one field and see what breaks](https://denis.guiraudet.fr/what-i-built/osmopolis)<br />
+<sub>Osmopolis, since 2025. TypeScript, Hono, Bun, Zod, MongoDB, React Native, Tailwind CSS, Storybook</sub>
 
 <br />
 
-## A ticket shop that lives in other people's websites
+## A ticket shop inside other people's websites
 
-<img src="img/shop.webp" width="100%" alt="The rabbit stands by a shopping bag and says: my checkout, inside a page with someone else's CSS." />
+<img src="img/shop.webp" width="100%" alt="The rabbit stands by a giant shopping bag and says: my ticket shop, in a page with someone else's CSS." />
 
-**The problem.** Leisure parks sell most of their tickets on their own website: WordPress, Wix, or something an agency made by hand in 2014. The checkout had to live inside those pages. An iframe would have been the easy way out, but it is awkward on a phone and looks bolted on, right when the visitor decides whether to trust it with a card number.
+Parks sell their tickets on their own websites: WordPress, Wix, or something an agency made by hand in 2014. The checkout had to live in those pages, and an iframe looks bolted on, right when the visitor decides whether to trust it with a card number.
 
-**How I solved it.** I built the shop as a web component: one script tag, a couple of attributes, and a full Vue 3 application runs inside the page, from the catalog to the payment. Most of the work went into isolating its styles, and I tested it on real client sites, because every surprising bug came from a page we had not written.
+- **One script tag:** a whole Vue 3 application runs in the page, from the catalog to the payment.
+- **Styles sealed off** from the page, and tested on real client sites, where every surprising bug came from.
+- **One shop for the public and for resellers:** prices, permissions and payment terms are settings.
 
-**What it changed.** The checkout looks the same whatever CSS it lands in, and the visitor never leaves the page. The same component serves the public and the resellers: prices, permissions and payment terms are configuration, so there is no second codebase to keep in sync.
+Today, the shop looks the same whatever page it lands in, and the visitor never leaves it.
 
-[Read the whole story](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [Try to break it](https://denis.guiraudet.fr/what-i-built/guidap) · Guidap, frontend tech lead, 2021 to 2025<br />
-<sub>Vue 3, TypeScript, Web Components, Vite, Nx, NestJS, PostgreSQL</sub>
+[The full story](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [Try to break it](https://denis.guiraudet.fr/what-i-built/guidap)<br />
+<sub>Guidap, frontend tech lead, 2021 to 2025. Vue 3, TypeScript, Web Components, Vite, Nx, NestJS, PostgreSQL</sub>
 
 <br />
 
@@ -45,36 +49,34 @@ Here are three problems from that work, and how I solved them.
 
 <img src="img/till.webp" width="100%" alt="The rabbit stands by a giant cash register and says: there is a queue. It has to be fast, vouchers and all." />
 
-**The problem.** Selling at a counter looks like selling online, and it is not. There is a queue. The staff use the same three screens hundreds of times a day, and work around anything slow. And people pay in ways the web never sees. A separate application would have been faster to ship, but then online and counter sales drift apart, and the reports stop adding up.
+At a counter, the staff use the same three screens hundreds of times a day, and work around anything slow. A separate application would have shipped sooner, but then online and counter sales drift apart, and the reports stop adding up.
 
-**How I solved it.** I kept one order model for the shop and the till, and only let them differ where the counter really does: payment methods, ticket printing, and a screen made for speed. With Adyen, a card that goes through is a week of work. The rest of the year went into refunds, partial refunds and French meal vouchers, so I treated those as normal cases from the start.
+- **One order model** behind the shop and the till.
+- **Refunds, partial refunds and meal vouchers** as normal cases, from the start. Cards go through Adyen.
+- **A screen made for speed,** and tickets with a barcode.
 
-**What it changed.** A ticket bought online and one sold at the counter are the same thing when they reach the scanner at the door. Reports, refunds and capacity all read a single definition of an order.
+Today, a ticket bought online and one sold at the counter are the same thing at the gate.
 
-[Read the whole story](https://denis.guiraudet.fr/work/pos-and-payments) · [Serve three customers](https://denis.guiraudet.fr/what-i-built/guidap) · Guidap, frontend tech lead, 2021 to 2025<br />
-<sub>Vue 3, TypeScript, NestJS, PostgreSQL, Adyen, Docker</sub>
+[The full story](https://denis.guiraudet.fr/work/pos-and-payments) · [Serve three customers](https://denis.guiraudet.fr/what-i-built/guidap)<br />
+<sub>Guidap, frontend tech lead, 2021 to 2025. Vue 3, TypeScript, NestJS, PostgreSQL, Adyen, Docker</sub>
 
 <br />
 
 ## On my own time
 
-<img src="img/home.webp" width="100%" alt="The rabbit stands by a block of grass with servers inside, next to a yellow television." />
+<img src="img/park.webp" width="100%" alt="The square of a theme park made of small blocks: a merry-go-round, a crowd, and a roller coaster that starts in the mouth of a giant rabbit. A signpost shows the way to five lands." />
 
-**[My website](https://denis.guiraudet.fr)** shows what I do without yet another page to scroll. It is a small sea: you sail a boat from island to island, and you can try my projects when you land. Its voxel engine runs on WebGL 2, and every island is drawn by code. It is also my test bench for what AIs can do, so it often gets replaced by a new one.
-
-**My Minecraft server** goes from a bare OVH machine to a world you can play in with a single Ansible playbook. BlueMap draws that world as a map in the browser, and Uptime Kuma tells me when something is down.
-
-**My media center** is a streaming service that I run myself: Jellyfin plays, Sonarr, Radarr and Bazarr keep films, series and subtitles in order, Traefik gives each service its address, and Grafana shows how it is all doing.
+- **[My website](https://denis.guiraudet.fr)** is a small sea: you sail from island to island, and try my projects when you land. Finish the tour, and a theme park comes up, with a land for each thing I like: World of Warcraft, anime, tabletop RPGs, Counter-Strike, SimCity and Civilization. It's also where I test what AI can do, so it gets replaced often.
+- **[My Minecraft server](https://denis.guiraudet.fr/what-i-built/minecraft-server)** goes from a bare machine to a playable world with one Ansible playbook.
+- **[My media center](https://denis.guiraudet.fr/what-i-built/media-center)** is my own streaming service: Jellyfin plays, Sonarr and Radarr tidy the shelves, Grafana tells me how it is doing.
 
 <br />
 
 ## How I work
 
-**Specs first.** I draw clean lines between the parts of a system before I write any business logic.
-
-**The process before the bug.** If something slows the team down or breaks silently, I fix the process first. The setup CLI, the shared UI kit and the Docker environments are all that kind of work.
-
-**AI every day, architecture by me.** AI tools multiply what I do. The decisions stay mine.
+- **Specs first.** I settle how the parts fit together before I write any business logic.
+- **AI every day.** It speeds me up. The architecture stays my call.
+- **Easy to pick up.** Clean code, solid CI/CD, and nothing that slows down the next developer.
 
 The rest of the road, from an internship on flight software to a founding team, is in [my journey](JOURNEY.md).
 
