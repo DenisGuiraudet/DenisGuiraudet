@@ -15,7 +15,7 @@
 - **Strongest in:** TypeScript, Vue and Nuxt, NestJS and Hono, Bun and Node.js, Docker, CI/CD.
 - **Based in:** Toulouse, France. I work in French and English.
 
-**[Read my CV](https://denis.guiraudet.fr/cv)** · **[Find me on LinkedIn](https://www.linkedin.com/in/denis-guiraudet/)** · **[Write me an email](mailto:guiraudet@live.fr)**
+**[Read my CV](https://denis.guiraudet.fr/cv)** · **[Find me on LinkedIn](https://www.linkedin.com/in/denis-guiraudet/)** · **[Write me an email](mailto:denisguiraudet@gmail.com)**
 
 <br />
 
@@ -31,7 +31,7 @@ Guidap takes bookings for canoe trips and treetop parks, 4escape for escape room
 
 **The result:** customers of both companies move to a platform designed for them, and the code stays easy to extend as it grows.
 
-[The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform) · [Play with the API](https://denis.guiraudet.fr/what-i-built/osmopolis)<br />
+[The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform) · [Play with its API](https://denis.guiraudet.fr/projects/osmopolis)<br />
 <sub>Osmopolis, founding team, since 2025. TypeScript, Hono, Bun, Zod, MongoDB, BullMQ, Rust, React Native, Tailwind CSS</sub>
 
 <br />
@@ -92,7 +92,7 @@ Infrastructure is where I am growing now. It began with the Docker setup of my t
 
 - **For the team:** the Docker setup that developers work in, and the move to Keycloak, for one way to log in.
 - **Up to production:** releases with Argo CD at Guidap, then GitHub Actions that prepare the releases of Osmopolis and post their status in Slack.
-- **At home:** [a Minecraft server](https://denis.guiraudet.fr/what-i-built/minecraft-server) that one Ansible playbook builds from a bare machine, and [a media center](https://denis.guiraudet.fr/what-i-built/media-center) behind Traefik, watched by Grafana.
+- **At home:** [a Minecraft server](https://denis.guiraudet.fr/projects/minecraft-server) that one Ansible playbook builds from a bare machine, and [a media center](https://denis.guiraudet.fr/projects/media-center) behind Traefik, watched by Grafana.
 
 **The result:** I can follow a feature from its spec to the machine it runs on.
 
@@ -112,7 +112,7 @@ Parks sell tickets on their own website and at the counter. At Guidap, I built b
 
 **The result:** a ticket bought online and one sold at the counter are the same thing at the gate, and in every report.
 
-[The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [The full story of the till](https://denis.guiraudet.fr/work/pos-and-payments) · [Try them both](https://denis.guiraudet.fr/what-i-built/guidap)<br />
+[The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component) · [The full story of the till](https://denis.guiraudet.fr/work/pos-and-payments) · [Try them both](https://denis.guiraudet.fr/projects/guidap)<br />
 <sub>Guidap, frontend tech lead, 2021 to 2025. Vue 3, TypeScript, Web Components, Vite, Nx, NestJS, PostgreSQL, Adyen</sub>
 
 <br />
@@ -136,6 +136,6 @@ From an internship on flight software to a founding team: the whole road is in [
 
 <br />
 
-<a href="mailto:guiraudet@live.fr"><img src="img/contact.webp" width="100%" alt="At night, under a lighthouse, the rabbit says: your turn! Write to me." /></a>
+<a href="mailto:denisguiraudet@gmail.com"><img src="img/contact.webp" width="100%" alt="At night, under a lighthouse, the rabbit says: your turn! Write to me." /></a>
 
-A product to build, a question about any of this, or the best One Piece arc: [write me an email](mailto:guiraudet@live.fr), or say hello on [LinkedIn](https://www.linkedin.com/in/denis-guiraudet/). My CV is [in English](https://denis.guiraudet.fr/cv) and [in French](https://denis.guiraudet.fr/fr/cv).
+A product to build, a question about any of this, or the best One Piece arc: [write me an email](mailto:denisguiraudet@gmail.com), or say hello on [LinkedIn](https://www.linkedin.com/in/denis-guiraudet/). My CV is [in English](https://denis.guiraudet.fr/cv) and [in French](https://denis.guiraudet.fr/fr/cv).

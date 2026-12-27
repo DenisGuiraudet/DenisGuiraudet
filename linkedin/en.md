@@ -127,6 +127,15 @@ Algorithms, databases, networking, and software foundations.
 
 ## Projects
 
+### Grandline, developer platform (Osmopolis)
+One command starts the whole product on a developer's machine, another one examines the machine and gives the cure, and automatic tests shop through all the apps every night. Bun, TypeScript, Docker, Playwright, GitHub Actions.
+
+### Superadmin (Osmopolis)
+The control room of the platform, started from an empty folder: the health of each customer, permissions down to the single button, migrations, queues, caches and statistics. Nuxt, Vue 3, TypeScript, ClickHouse.
+
+### AI agents that follow the house rules (Osmopolis)
+About fifty skills that I wrote for them, a shared glossary, and the means to run the whole product and check their own work. Claude Code, agent skills, AGENTS.md, MCP.
+
 ### Personal website
 A sea with islands to sail to, and projects to try when you land. Nuxt, and a voxel engine on WebGL 2. https://denis.guiraudet.fr
 
