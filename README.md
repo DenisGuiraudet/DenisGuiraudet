@@ -11,8 +11,8 @@
 
 - **Best at:** code architecture, internal tools for developers, and AI agents that follow the house rules.
 - **Today:** building Osmopolis since its first week. It is the platform that came out of the merger of Guidap and 4escape.
-- **Before:** frontend tech lead at Guidap for almost four years. I led the move from a PHP monolith to Vue 3.
-- **Strongest in:** TypeScript, Vue and Nuxt, NestJS and Hono, Bun and Node.js, Docker, CI/CD.
+- **Before:** frontend tech lead at Guidap for almost four years. I led the move from a PHP monolith to Vue 3 and NestJS.
+- **Expert in:** TypeScript, Vue and Nuxt, NestJS and Hono, Bun and Node.js, Docker, CI/CD.
 - **Based in:** Toulouse, France. I work in French and English.
 
 **[Read my CV](https://denis.guiraudet.fr/cv)** · **[Find me on LinkedIn](https://www.linkedin.com/in/denis-guiraudet/)** · **[Write me an email](mailto:denisguiraudet@gmail.com)**

@@ -17,7 +17,7 @@ Ce que je fais le mieux :
 • Dompter l'IA. J'ai écrit une cinquantaine de skills qui apprennent aux agents notre façon de construire, de tester et de nommer les choses. Ils accélèrent le travail, et les choix d'architecture restent les miens.
 • L'infra, où je progresse en ce moment : Docker, GitHub Actions, Argo CD, Keycloak, Ansible.
 
-Avant cela, chez Guidap, j'ai mené le passage d'un monolithe PHP à Vue 3, et construit une boutique en ligne qui s'installe dans n'importe quel site, et une caisse sur le même modèle de commande.
+Avant cela, chez Guidap, j'ai mené le passage d'un monolithe PHP à Vue 3 et NestJS, et construit une boutique en ligne qui s'installe dans n'importe quel site, et une caisse sur le même modèle de commande.
 
 J'écris les specs d'abord, et j'aime les tests qui prouvent quelque chose.
 
@@ -44,7 +44,7 @@ Guidap et 4escape ont fusionné, et j'ai rejoint l'équipe fondatrice pour conce
 ### Tech lead frontend / Ingénieur full-stack, Guidap
 **Juillet 2021 à avril 2025**
 
-J'ai mené le front-end d'un monolithe PHP à Vue 3, et construit la boutique en ligne et la caisse.
+J'ai mené le passage d'un monolithe PHP à Vue 3 et NestJS, et construit la boutique en ligne et la caisse.
 
 • Une boutique qui s'installe dans n'importe quel site : un web component aux styles isolés, du catalogue au paiement. On réserve sans quitter la page, et le même composant sert le public et les revendeurs.
 • Une caisse faite pour aller vite : un seul modèle de commande pour le guichet et le web, des billets à code-barres, et des paiements Adyen avec remboursements, même partiels, et titres-restaurant.

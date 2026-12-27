@@ -17,7 +17,7 @@ What I'm best at:
 • AI agents, tamed. I wrote about fifty skills that teach them our way of building, testing and naming things. They speed up the work, and the architecture stays my call.
 • Infrastructure, where I'm growing now: Docker, GitHub Actions, Argo CD, Keycloak, Ansible.
 
-Before that, at Guidap, I led the move from a PHP monolith to Vue 3, and built an online shop that fits into any website and a till on the same order model.
+Before that, at Guidap, I led the move from a PHP monolith to Vue 3 and NestJS, and built an online shop that fits into any website and a till on the same order model.
 
 I write the specs first, and I like tests that prove something.
 
@@ -44,7 +44,7 @@ Guidap and 4escape merged, and I joined the founding team to design and build on
 ### Frontend Tech Lead / Full-Stack Engineer, Guidap
 **July 2021 to April 2025**
 
-I led the front end from a PHP monolith to Vue 3, and built the online shop and the till.
+I led the move from a PHP monolith to Vue 3 and NestJS, and built the online shop and the till.
 
 • A shop that fits into any website: a web component with isolated styles, from the catalog to the payment. Visitors book without leaving the page, and the same component serves the public and the resellers.
 • A till made for speed: one order model for the counter and the web, barcode tickets, and Adyen payments with refunds, partial refunds and meal vouchers.

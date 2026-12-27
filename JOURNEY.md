@@ -48,7 +48,7 @@ I started it from an empty folder, and it has become the place where the platfor
 
 *May 2018 to July 2019, then 2021 to April 2025*
 
-Guidap sells tickets for canoe trips, treetop parks and caves. I started there as an apprentice, on the core booking logic and the screens of daily operations, in Vue.js inside a PHP monolith. I came back in 2021 for a month as a freelancer, to build a booking module, then as frontend tech lead, to lead the front end from that monolith to Vue 3.
+Guidap sells tickets for canoe trips, treetop parks and caves. I started there as an apprentice, on the core booking logic and the screens of daily operations, in Vue.js inside a PHP monolith. I came back in 2021 for a month as a freelancer, to build a booking module, then as frontend tech lead, to lead the move from that monolith to Vue 3 and NestJS.
 
 ### The products
 
