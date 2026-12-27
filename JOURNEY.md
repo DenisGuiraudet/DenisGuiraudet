@@ -2,7 +2,7 @@
 
 # My journey
 
-From an internship on flight software to the founding team of a booking platform. The latest comes first, with what I built at each step.
+From my first internship to the founding team of a booking platform. The latest job comes first, with what I built each time.
 
 <br />
 
@@ -10,37 +10,37 @@ From an internship on flight software to the founding team of a booking platform
 
 *Product engineer, since May 2025*
 
-Guidap and 4escape merged, and wanted one platform for all their customers. I have been building it since its first week: the specs, the architecture, the apps, and the tools that help the whole team ship. More than 1,000 of my pull requests are in it, and I reviewed more than 1,000 from my teammates.
+Guidap and 4escape merged, and needed one platform for all their customers. I have been building it since its first week: the specs, the architecture, the apps, and the tools that help the whole team. More than 1,000 of my pull requests are in it, and I reviewed more than 1,000 from my teammates.
 
 ### The architecture
 
-- **One base for every feature.** Its permission, its inputs and its errors are always in the same place, so whoever opens the code finds their way.
-- **An API that documents itself.** The pages that partners read are generated from the code, and a test keeps the error codes stable.
-- **Speed where it counts.** Long exports run in the background, and a small Rust program merges all the tickets of an order into one PDF.
-- **A mobile app that is quick to review.** The React Native app is made of small components, and each one can be looked at alone in Storybook.
+- **Every feature is built the same way.** Permissions, inputs and errors are always in the same place, so any developer can find their way in the code.
+- **Documentation that writes itself.** The pages that partners read are generated from the code, and a test makes sure the error codes do not change by accident.
+- **Fast where it matters.** Long exports run in the background, and a small Rust program puts all the tickets of an order into one PDF.
+- **A mobile app that is easy to review.** The React Native app is made of small parts, and each one can be looked at alone in Storybook.
 
 [The full story of the platform](https://denis.guiraudet.fr/work/osmopolis-platform)
 
-### Grandline, the platform of our developers
+### Grandline, the tool of our developers
 
-- **From an empty laptop to a running product.** I started the command line in my first month. It clones the projects, installs the certificates, fills in the settings and starts everything.
-- **A doctor.** It examines the machine in about twenty chapters, from Docker to the phone simulators, and gives the cure for what it finds.
-- **Tests that go shopping.** Every night they go through all the apps the way a customer would, and a report is there in the morning.
-- **Releases that prepare themselves.** GitHub Actions do the work, and post in Slack how far they are.
+- **One command to start.** I started the command line in my first month. It downloads the projects, installs the certificates, fills in the settings and starts everything.
+- **One command to check a computer.** It goes through about twenty checks, from Docker to the phone simulators, and says how to fix what is wrong.
+- **A test customer every night.** Automatic tests use all the apps like a real customer, and a report is there in the morning.
+- **Automatic releases.** GitHub Actions do the work, and post their status in Slack.
 
-### The superadmin, our control room
+### The superadmin, our admin app
 
-- **The health of each customer on one page:** their setup, their data and their sales, and what needs attention.
-- **Permissions down to the single button.** People can only hand out the rights that their own role allows.
-- **The engine room too.** Migrations, queues, caches, statistics on ClickHouse, and the reports of the nightly tests.
+- **One page for each customer:** their setup, their data, their sales, and what needs attention.
+- **The right access for each person.** Permissions are set button by button, and nobody can give more rights than their own role has.
+- **The technical side too.** Database changes, background jobs, caches, statistics with ClickHouse, and the reports of the nightly tests.
 
-I started it from an empty folder, and it has become the place where the platform is run.
+I started it from an empty folder. Today the team runs the platform from it.
 
-### AI agents that know the house
+### AI agents that know how we work
 
-- **About fifty skills.** Short guides that I wrote for the agents: how we add a feature, an endpoint, a test or a migration.
-- **One vocabulary.** A shared glossary, so that people and agents give the same name to the same thing.
-- **Proof before trust.** A bug fix comes with a test that fails on the old code, and agents run the whole product to check their own work.
+- **About fifty short guides, called "skills".** I wrote them for the agents: how we add a feature, a test or a database change.
+- **The same words for everyone.** People and agents share one word list, so they use the same name for the same thing.
+- **Tests before trust.** Every bug fix comes with a test that fails on the old code, and agents run the whole product to check their own work.
 
 <br />
 
@@ -48,19 +48,19 @@ I started it from an empty folder, and it has become the place where the platfor
 
 *May 2018 to July 2019, then 2021 to April 2025*
 
-Guidap sells tickets for canoe trips, treetop parks and caves. I started there as an apprentice, on the core booking logic and the screens of daily operations, in Vue.js inside a PHP monolith. I came back in 2021 for a month as a freelancer, to build a booking module, then as frontend tech lead, to lead the move from that monolith to Vue 3 and NestJS.
+Guidap sells tickets for canoe trips, adventure parks and caves. I started there as an apprentice, on the booking code and the screens that the teams use every day, in Vue.js inside a PHP monolith. I came back in 2021, first for a month as a freelancer, to build a booking module. Then I became frontend tech lead, and led the move from that monolith to Vue 3 and NestJS.
 
 ### The products
 
-- **A ticket shop that fits into any website.** I built it as a web component, with its styles sealed off from the page. One script tag brings all of it, from the catalog to the payment. [The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component)
-- **A till that keeps the queue moving.** I built it on the same order model as the shop, with barcode tickets, refunds and meal vouchers. [The full story of the till](https://denis.guiraudet.fr/work/pos-and-payments)
-- **One UI kit for three applications.** I led the move to a Vue 3, Vite and Nx monorepo, where a change to a button or a form lands everywhere at once.
+- **A ticket shop that fits into any website.** One line of code adds all of it, from the catalog to the payment. I built it as a web component, so the style of the website cannot break it. [The full story of the shop](https://denis.guiraudet.fr/work/embeddable-commerce-component)
+- **A cash register made for speed.** It uses the same orders as the shop, with barcode tickets, refunds and meal vouchers. [The full story of the cash register](https://denis.guiraudet.fr/work/pos-and-payments)
+- **The same buttons and forms in three apps.** I led the move to one shared UI kit, with Vue 3, Vite and Nx: change a button once, and it changes everywhere.
 
 ### My first steps in infrastructure
 
-- **A setup that works the same for everyone.** I reworked the Docker setup and the internal tools of the team, and that is why the rest shipped at a good pace.
-- **One way to log in.** I designed the move to Keycloak.
-- **Up to production.** Then came the build pipelines, and releases with Argo CD.
+- **The same setup for everyone.** I improved the Docker setup and the internal tools of the team, which helped us deliver the rest at a good pace.
+- **A single login.** I designed the move to Keycloak.
+- **Releases.** Then came the build pipelines, and releases with Argo CD.
 
 <br />
 
@@ -68,7 +68,7 @@ Guidap sells tickets for canoe trips, treetop parks and caves. I started there a
 
 *Full-stack developer, at IoT Valley then AirSaas, September 2019 to June 2021*
 
-Nearly two years on a project management tool, in React and Django. I brought Algolia search to the whole platform, wrote my thesis on how search engines work, and built core features.
+Nearly two years on a project management tool, in React and Django. I added Algolia search to the whole platform, wrote my thesis on how search engines work, and built key features.
 
 <br />
 
@@ -82,9 +82,9 @@ My first internship, in a research environment: new features for a flight manage
 
 ## On my own time
 
-- **[A Minecraft server](https://denis.guiraudet.fr/projects/minecraft-server)** that one Ansible playbook builds, from a bare machine to a world you can play in.
-- **[A media center](https://denis.guiraudet.fr/projects/media-center)** at home: a streaming service of my own, behind Traefik and watched by Grafana.
-- **[My website](https://denis.guiraudet.fr)**, islands in 3D that also serve to test what AI can do.
+- **[A Minecraft server](https://denis.guiraudet.fr/projects/minecraft-server)** that one Ansible script installs on an empty machine, ready to play.
+- **[A media center](https://denis.guiraudet.fr/projects/media-center)** at home: my own streaming service, with Traefik and Grafana.
+- **[My website](https://denis.guiraudet.fr)**, islands in 3D. It is also where I test what AI can do.
 - **[An Android app](https://denis.guiraudet.fr/projects/car-telemetry)** that reads the sensors of a car.
 
 <br />

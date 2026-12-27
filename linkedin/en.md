@@ -2,24 +2,24 @@
 
 ## Headline
 
-Product engineer, founding team at Osmopolis · Code architecture, internal tools, and AI agents that follow the house rules · TypeScript, Vue, Docker
+Product engineer, founding team at Osmopolis · Code architecture, internal tools, and AI agents that know how the team works · TypeScript, Vue, NestJS, Docker
 
 ---
 
 ## About
 
-I'm a product engineer with 8+ years of experience, on the founding team at Osmopolis. Escape rooms, karting tracks and adventure parks sell their tickets with the software I build, and I take it from the spec to the server.
+I'm a product engineer with 8+ years of experience, on the founding team at Osmopolis. Escape rooms, karting tracks and adventure parks sell their tickets with the software I build, and I work on all of it, from the first idea to the servers.
 
 What I'm best at:
 
-• Code architecture. One platform for canoe trips and escape rooms, after the merger of Guidap and 4escape: one way to build a feature, and an API that documents itself.
-• Internal tools. One command starts our whole stack, another one checks a machine and says how to fix it, and automatic tests buy from us every night. I also started the superadmin where the team runs the platform.
-• AI agents, tamed. I wrote about fifty skills that teach them our way of building, testing and naming things. They speed up the work, and the architecture stays my call.
+• Code architecture. Guidap and 4escape merged, and now share one platform for canoe trips and escape rooms. Every feature is built the same way, and the API documentation is generated from the code.
+• Internal tools. One command starts the whole product, another one checks a computer and says how to fix it, and automatic tests buy tickets like real customers every night. I also started the admin app from which the team runs the platform.
+• AI agents, tamed. I wrote about fifty short guides ("skills") that teach them how we build, test and name things. They save us time, and I still make the architecture decisions.
 • Infrastructure, where I'm growing now: Docker, GitHub Actions, Argo CD, Keycloak, Ansible.
 
-Before that, at Guidap, I led the move from a PHP monolith to Vue 3 and NestJS, and built an online shop that fits into any website and a till on the same order model.
+Before that, at Guidap, I led the move from a PHP monolith to Vue 3 and NestJS, and built an online shop that fits into any website, and the cash register that works with it.
 
-I write the specs first, and I like tests that prove something.
+I write the specs first, and I like tests that catch real bugs.
 
 Try my projects: https://denis.guiraudet.fr
 
@@ -32,10 +32,10 @@ Try my projects: https://denis.guiraudet.fr
 
 Guidap and 4escape merged, and I joined the founding team to design and build one platform for all their customers.
 
-• Architecture: every feature starts from the same base, with its permission, its inputs and its errors. The API documents itself, long exports run in the background, and a small Rust program merges the tickets of an order into one PDF.
-• Developer platform (Grandline): one command to start everything, a "doctor" that checks a machine and says how to fix it, tests that go through all the apps every night, and automated releases.
-• Superadmin: started from an empty folder. The health of each customer, permissions down to the button, statistics, queues and migrations.
-• AI agents: about fifty skills, a shared glossary, and tests that hold them to the rules.
+• Architecture: every feature is built the same way, with permissions, inputs and errors in the same place. The API documentation is generated from the code, long exports run in the background, and a small Rust program puts the tickets of an order into one PDF.
+• Developer platform (Grandline): one command to start everything, another one to check a computer and say how to fix it, tests that use all the apps like a customer every night, and automatic releases.
+• Superadmin, our internal admin app, started from an empty folder: one page per customer, permissions set button by button, statistics, background jobs and database changes.
+• AI agents: about fifty short guides ("skills"), one shared word list, and tests that check their work.
 
 **Tech:** TypeScript, Hono, Bun, Nuxt, React Native, MongoDB, ClickHouse, Docker, Playwright, GitHub Actions
 
@@ -44,12 +44,12 @@ Guidap and 4escape merged, and I joined the founding team to design and build on
 ### Frontend Tech Lead / Full-Stack Engineer, Guidap
 **July 2021 to April 2025**
 
-I led the move from a PHP monolith to Vue 3 and NestJS, and built the online shop and the till.
+I led the move from a PHP monolith to Vue 3 and NestJS, and built the online shop and the cash register.
 
-• A shop that fits into any website: a web component with isolated styles, from the catalog to the payment. Visitors book without leaving the page, and the same component serves the public and the resellers.
-• A till made for speed: one order model for the counter and the web, barcode tickets, and Adyen payments with refunds, partial refunds and meal vouchers.
-• One UI kit for three applications: a Vue 3, Vite and Nx monorepo, where a change lands everywhere at once.
-• My first steps in infrastructure: the Docker setup and tools of the team, the move to Keycloak single sign-on, build pipelines, and releases to production with Argo CD.
+• A shop that fits into any website, from the catalog to the payment: a web component that the style of the website cannot break. Visitors book without leaving the page, and resellers use the same shop.
+• A cash register (POS) made for speed: the same orders at the counter and online, barcode tickets, and Adyen payments with full or partial refunds and meal vouchers.
+• The same buttons and forms in three apps: one shared UI kit in a Vue 3, Vite and Nx monorepo.
+• My first steps in infrastructure: the Docker setup and tools of the team, a single login with Keycloak, build pipelines, and releases with Argo CD.
 
 **Tech:** Vue 3, Nuxt, TypeScript, Vite, Nx, NestJS, PostgreSQL, Docker, Keycloak, Argo CD, Adyen
 
@@ -59,7 +59,7 @@ I led the move from a PHP monolith to Vue 3 and NestJS, and built the online sho
 **January 2021 to June 2021**
 France
 
-A project management product. I brought Algolia search to the whole platform, and built features in React and Django.
+A project management product. I added Algolia search to the whole platform, and built features in React and Django.
 
 **Tech:** React, Django, Python, Algolia
 
@@ -89,7 +89,7 @@ Full-stack development in React and Django.
 **May 2018 to July 2019**
 Labège, Occitanie, France
 
-My first years with bookings: the core booking logic and the screens of daily operations, in Vue.js inside the PHP monolith.
+My first years with bookings: the booking code and the screens that the teams use every day, in Vue.js inside the PHP monolith.
 
 **Tech:** Vue.js, PHP, JavaScript
 
@@ -128,19 +128,19 @@ Algorithms, databases, networking, and software foundations.
 ## Projects
 
 ### Grandline, developer platform (Osmopolis)
-One command starts the whole product on a developer's machine, another one examines the machine and gives the cure, and automatic tests shop through all the apps every night. Bun, TypeScript, Docker, Playwright, GitHub Actions.
+One command starts the whole product on a developer's computer, another one checks the computer and says how to fix it, and automatic tests use all the apps like a real customer every night. Bun, TypeScript, Docker, Playwright, GitHub Actions.
 
 ### Superadmin (Osmopolis)
-The control room of the platform, started from an empty folder: the health of each customer, permissions down to the single button, migrations, queues, caches and statistics. Nuxt, Vue 3, TypeScript, ClickHouse.
+The internal app from which the team runs the platform, started from an empty folder: one page per customer, permissions set button by button, database changes, background jobs, caches and statistics. Nuxt, Vue 3, TypeScript, ClickHouse.
 
-### AI agents that follow the house rules (Osmopolis)
-About fifty skills that I wrote for them, a shared glossary, and the means to run the whole product and check their own work. Claude Code, agent skills, AGENTS.md, MCP.
+### AI agents that know how the team works (Osmopolis)
+About fifty short guides ("skills") that I wrote for them, one shared word list, and a way to run the whole product and check their own work. Claude Code, agent skills, AGENTS.md, MCP.
 
 ### Personal website
 A sea with islands to sail to, and projects to try when you land. Nuxt, and a voxel engine on WebGL 2. https://denis.guiraudet.fr
 
 ### Minecraft server
-From a bare OVH machine to a world you can play in, with a single Ansible playbook. Docker, BlueMap, Portainer, Uptime Kuma.
+One Ansible script installs it all on an empty OVH server, ready to play. Docker, BlueMap, Portainer, Uptime Kuma.
 
 ### Media center
 A streaming service that I run myself. Jellyfin, Sonarr, Radarr, Bazarr, Traefik, Grafana, Prometheus.

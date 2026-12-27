@@ -2,24 +2,24 @@
 
 ## Titre
 
-Product engineer, équipe fondatrice d'Osmopolis · Architecture, outils internes et agents IA qui suivent les règles de la maison · TypeScript, Vue, Docker
+Product engineer, équipe fondatrice d'Osmopolis · Architecture, outils internes et agents IA qui connaissent les règles de l'équipe · TypeScript, Vue, NestJS, Docker
 
 ---
 
 ## Infos
 
-Product engineer, plus de 8 ans de métier, aujourd'hui dans l'équipe fondatrice d'Osmopolis. Des escape games, des kartings et des parcs d'aventure vendent leurs billets avec les logiciels que je développe, et je les mène de la spec jusqu'au serveur.
+Product engineer, plus de 8 ans de métier, aujourd'hui dans l'équipe fondatrice d'Osmopolis. Des escape games, des kartings et des parcs d'aventure vendent leurs billets avec les logiciels que je développe, et je m'occupe de tout, de la première idée aux serveurs.
 
 Ce que je fais le mieux :
 
-• L'architecture du code. Une seule plateforme pour le canoë et l'escape game, après la fusion de Guidap et 4escape : une seule façon de construire une fonctionnalité, et une API qui écrit sa propre doc.
-• Les outils internes. Une commande lance toute la stack, une autre examine une machine et dit comment la réparer, et des tests automatiques achètent chez nous toutes les nuits. J'ai aussi créé le superadmin avec lequel l'équipe pilote la plateforme.
-• Dompter l'IA. J'ai écrit une cinquantaine de skills qui apprennent aux agents notre façon de construire, de tester et de nommer les choses. Ils accélèrent le travail, et les choix d'architecture restent les miens.
+• L'architecture du code. Guidap et 4escape ont fusionné, et partagent maintenant une seule plateforme pour le canoë et l'escape game. Chaque fonctionnalité est construite de la même façon, et la doc de l'API est générée depuis le code.
+• Les outils internes. Une commande lance tout le produit, une autre vérifie un ordinateur et dit comment le réparer, et des tests automatiques achètent des billets comme de vrais clients toutes les nuits. J'ai aussi créé l'application d'administration avec laquelle l'équipe gère la plateforme.
+• Dompter l'IA. J'ai écrit une cinquantaine de guides courts (des « skills ») qui apprennent aux agents notre façon de construire, de tester et de nommer les choses. Ils nous font gagner du temps, et les choix d'architecture restent les miens.
 • L'infra, où je progresse en ce moment : Docker, GitHub Actions, Argo CD, Keycloak, Ansible.
 
-Avant cela, chez Guidap, j'ai mené le passage d'un monolithe PHP à Vue 3 et NestJS, et construit une boutique en ligne qui s'installe dans n'importe quel site, et une caisse sur le même modèle de commande.
+Avant cela, chez Guidap, j'ai mené le passage d'un monolithe PHP à Vue 3 et NestJS, et construit une boutique en ligne qui s'installe dans n'importe quel site, et la caisse qui va avec.
 
-J'écris les specs d'abord, et j'aime les tests qui prouvent quelque chose.
+J'écris les specs d'abord, et j'aime les tests qui attrapent de vrais bugs.
 
 Mes projets s'essaient ici : https://denis.guiraudet.fr/fr
 
@@ -32,10 +32,10 @@ Mes projets s'essaient ici : https://denis.guiraudet.fr/fr
 
 Guidap et 4escape ont fusionné, et j'ai rejoint l'équipe fondatrice pour concevoir et construire une seule plateforme pour tous leurs clients.
 
-• Architecture : chaque fonctionnalité part de la même base, avec sa permission, ses entrées et ses erreurs. L'API écrit sa propre doc, les longs exports tournent en arrière-plan, et un petit programme en Rust réunit les billets d'une commande en un seul PDF.
-• Plateforme de dev (Grandline) : une commande pour tout lancer, un « doctor » qui examine une machine et dit comment la réparer, des tests qui traversent toutes les applications chaque nuit, et des releases automatisées.
-• Superadmin : créé à partir d'un dossier vide. La santé de chaque client, des permissions jusqu'au bouton, les statistiques, les files d'attente et les migrations.
-• Agents IA : une cinquantaine de skills, un glossaire partagé, et des tests qui font respecter les règles.
+• Architecture : chaque fonctionnalité est construite de la même façon, avec les droits, les entrées et les erreurs toujours au même endroit. La doc de l'API est générée depuis le code, les longs exports tournent en arrière-plan, et un petit programme en Rust réunit les billets d'une commande en un seul PDF.
+• Plateforme de dev (Grandline) : une commande pour tout lancer, une autre pour vérifier un ordinateur et dire comment le réparer, des tests qui utilisent toutes les applications comme un client chaque nuit, et des mises en production automatiques.
+• Superadmin, notre application d'administration, créée à partir d'un dossier vide : une page par client, des droits réglés bouton par bouton, les statistiques, les tâches de fond et les changements de la base de données.
+• Agents IA : une cinquantaine de guides courts (des « skills »), un vocabulaire commun, et des tests qui vérifient leur travail.
 
 **Tech :** TypeScript, Hono, Bun, Nuxt, React Native, MongoDB, ClickHouse, Docker, Playwright, GitHub Actions
 
@@ -46,10 +46,10 @@ Guidap et 4escape ont fusionné, et j'ai rejoint l'équipe fondatrice pour conce
 
 J'ai mené le passage d'un monolithe PHP à Vue 3 et NestJS, et construit la boutique en ligne et la caisse.
 
-• Une boutique qui s'installe dans n'importe quel site : un web component aux styles isolés, du catalogue au paiement. On réserve sans quitter la page, et le même composant sert le public et les revendeurs.
-• Une caisse faite pour aller vite : un seul modèle de commande pour le guichet et le web, des billets à code-barres, et des paiements Adyen avec remboursements, même partiels, et titres-restaurant.
-• Un UI kit pour trois applications : un monorepo Vue 3, Vite et Nx, où un changement arrive partout à la fois.
-• Mes débuts en infra : l'environnement Docker et les outils de l'équipe, le passage à Keycloak (SSO), les pipelines de build, et les mises en production avec Argo CD.
+• Une boutique qui s'installe dans n'importe quel site, du catalogue au paiement : un web component que le style du site ne peut pas casser. On réserve sans quitter la page, et les revendeurs utilisent la même boutique.
+• Une caisse faite pour aller vite : les mêmes commandes au guichet et en ligne, des billets à code-barres, et des paiements Adyen avec remboursements, même partiels, et titres-restaurant.
+• Les mêmes boutons et formulaires dans trois applications : un seul UI kit, dans un monorepo Vue 3, Vite et Nx.
+• Mes débuts en infra : l'environnement Docker et les outils de l'équipe, une connexion unique avec Keycloak (SSO), les pipelines de build, et les mises en production avec Argo CD.
 
 **Tech :** Vue 3, Nuxt, TypeScript, Vite, Nx, NestJS, PostgreSQL, Docker, Keycloak, Argo CD, Adyen
 
@@ -128,19 +128,19 @@ Algorithmique, bases de données, réseaux et développement logiciel.
 ## Projets
 
 ### Grandline, la plateforme de nos devs (Osmopolis)
-Une commande lance tout le produit sur la machine d'un dev, une autre examine la machine et donne le remède, et des tests font leurs achats dans toutes les applications chaque nuit. Bun, TypeScript, Docker, Playwright, GitHub Actions.
+Une commande lance tout le produit sur l'ordinateur d'un dev, une autre vérifie l'ordinateur et dit comment le réparer, et des tests utilisent toutes les applications comme un vrai client chaque nuit. Bun, TypeScript, Docker, Playwright, GitHub Actions.
 
 ### Superadmin (Osmopolis)
-La salle de contrôle de la plateforme, créée à partir d'un dossier vide : la santé de chaque client, des permissions jusqu'au bouton, les migrations, les files d'attente, les caches et les statistiques. Nuxt, Vue 3, TypeScript, ClickHouse.
+L'application avec laquelle l'équipe gère la plateforme, créée à partir d'un dossier vide : une page par client, des droits réglés bouton par bouton, les changements de la base de données, les tâches de fond, les caches et les statistiques. Nuxt, Vue 3, TypeScript, ClickHouse.
 
-### Des agents IA qui suivent les règles de la maison (Osmopolis)
-Une cinquantaine de skills que j'ai écrits pour eux, un glossaire partagé, et de quoi lancer tout le produit pour vérifier leur propre travail. Claude Code, agent skills, AGENTS.md, MCP.
+### Des agents IA qui connaissent les règles de l'équipe (Osmopolis)
+Une cinquantaine de guides courts (des « skills ») que j'ai écrits pour eux, un vocabulaire commun, et de quoi lancer tout le produit pour vérifier leur propre travail. Claude Code, agent skills, AGENTS.md, MCP.
 
 ### Site personnel
 Une mer, des îles à rejoindre en bateau, et des projets à essayer en débarquant. Nuxt, et un moteur de voxels en WebGL 2. https://denis.guiraudet.fr/fr
 
 ### Serveur Minecraft
-D'une machine OVH nue à un monde où l'on joue, avec un seul playbook Ansible. Docker, BlueMap, Portainer, Uptime Kuma.
+Un seul script Ansible installe tout sur un serveur OVH vide, prêt à jouer. Docker, BlueMap, Portainer, Uptime Kuma.
 
 ### Centre multimédia
 Un service de streaming que je fais tourner moi-même. Jellyfin, Sonarr, Radarr, Bazarr, Traefik, Grafana, Prometheus.
