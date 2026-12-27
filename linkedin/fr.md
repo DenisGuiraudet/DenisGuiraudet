@@ -127,6 +127,15 @@ Algorithmique, bases de données, réseaux et développement logiciel.
 
 ## Projets
 
+### Grandline, la plateforme de nos devs (Osmopolis)
+Une commande lance tout le produit sur la machine d'un dev, une autre examine la machine et donne le remède, et des tests font leurs achats dans toutes les applications chaque nuit. Bun, TypeScript, Docker, Playwright, GitHub Actions.
+
+### Superadmin (Osmopolis)
+La salle de contrôle de la plateforme, créée à partir d'un dossier vide : la santé de chaque client, des permissions jusqu'au bouton, les migrations, les files d'attente, les caches et les statistiques. Nuxt, Vue 3, TypeScript, ClickHouse.
+
+### Des agents IA qui suivent les règles de la maison (Osmopolis)
+Une cinquantaine de skills que j'ai écrits pour eux, un glossaire partagé, et de quoi lancer tout le produit pour vérifier leur propre travail. Claude Code, agent skills, AGENTS.md, MCP.
+
 ### Site personnel
 Une mer, des îles à rejoindre en bateau, et des projets à essayer en débarquant. Nuxt, et un moteur de voxels en WebGL 2. https://denis.guiraudet.fr/fr
 
